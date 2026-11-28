@@ -1,0 +1,521 @@
+rental_id,customer_code,customer_type,vehicle_id,vehicle_model,vehicle_category,pickup_district,pickup_date,expected_return_date,actual_return_date,daily_rate,total_amount,payment_method,rental_status,add_ons
+RNT-10001,CUST-1164,Corporate,VEH-101,Toyota RAV4,SUV,Rubavu,2026-05-30,2026-06-03,2026-06-03,55,220,Credit Card,Completed,
+RNT-10002,CUST-1140,Corporate,VEH-110,Ford Transit,Van,Nyarugenge,2026-01-26,2026-01-27,2026-01-27,90,90,Credit Card,Active,Roof Rack
+RNT-10003,CUST-1155,Corporate,VEH-109,Honda CR-V,SUV,Gasabo,2026-10-16,2026-10-23,2026-10-23,56,392,Cash,completed,"GPS, Insurance"
+RNT-10004,CUST-1002,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-07-03,2026-07-08,2026-07-08,110,550,Credit Card,Late Return,GPS
+RNT-10005,CUST-1024,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-07-05,2026-07-15,2026-07-15,38,380,Mobile Money,Cancelled,Roof Rack
+RNT-10006,CUST-1032,Corporate,VEH-102,Toyota Corolla,Sedan,Musanze,2026-06-09,2026-06-23,2026-06-25,38,532,mobile money,Late Return,Roof Rack
+RNT-10007,CUST-1050,Corporate,VEH-101,Toyota RAV4,SUV,Rubavu,2026-05-06,2026-05-19,2026-05-19,55,715,Mobile Money,Active,GPS
+RNT-10008,CUST-1098,VIP,VEH-108,Mitsubishi Montero,4x4,Rubavu,2026-07-15,2026-07-18,2026-07-18,78,234,Bank Transfer,Active,
+RNT-10009,CUST-1069,Corporate,VEH-110,Ford Transit,Van,Rubavu,2026-04-07,2026-04-16,2026-04-18,90,810,Credit Card,Active,None
+RNT-10010,CUST-1098,VIP,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-10-22,2026-10-26,2026-10-28,34,136,Bank Transfer,Completed,Child Seat
+RNT-10011,CUST-1009,VIP,VEH-107,Toyota Yaris,Compact,Kicukiro,2026-04-28,2026-05-08,2026-05-10,32,320,Bank Transfer,Active,
+RNT-10012,CUST-1128,Corporate,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-03-24,2026-03-29,2026-03-29,34,170,Credit Card,completed,Roof Rack
+RNT-10013,CUST-1068,Individual,VEH-107,Toyota Yaris,Compact,Musanze,2026-08-02,2026-08-08,2026-08-08,32,192,Credit Card,completed,None
+RNT-10014,CUST-1024,Corporate,VEH-102,Toyota Corolla,Sedan,Gasabo,2026-04-01,2026-04-14,2026-04-16,38,494,Cash,completed,GPS
+RNT-10015,CUST-1099,Corporate,VEH-110,Ford Transit,Van,Nyarugenge,2026-10-07,2026-10-12,2026-10-13,90,450,Mobile Money,Completed,
+RNT-10016,CUST-1138,VIP,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-03-08,2026-03-13,2026-03-13,34,170,Credit Card,Cancelled,GPS
+RNT-10017,CUST-1068,Individual,VEH-103,Hyundai Tucson,S.U.V.,Kigali,2026-06-11,2026-06-25,2026-06-27,52,728,mobile money,completed,Child Seat
+RNT-10018,CUST-1040,VIP,VEH-103,Hyundai Tucson,SUV,Musanze,2026-10-08,2026-10-09,2026-10-10,$52/day,52,Bank Transfer,Cancelled,GPS
+RNT-10019,CUST-1029,VIP,VEH-105,Kia Sportage,SUV,Gasabo,2026-02-08,2026-02-12,2026-02-13,50,200,Mobile Money,Completed,
+RNT-10020,CUST-1125,Corporate,VEH-109,Honda CR-V,SUV,Gasabo,2026-03-16,2026-03-27,2026-03-27,56,616,mobile money,Active,"GPS, Insurance"
+RNT-10021,CUST-1136,Individual,VEH-107,Toyota Yaris,Compact,Gasabo,2026-10-13,2026-10-26,2026-10-28,32,416,Card,Active,
+RNT-10022,CUST-1080,Corporate,VEH-111,Volkswagen Polo,Compact,rubavu,2026-08-22,2026-08-31,2026-08-31,34,306,Mobile Money,Active,Child Seat
+RNT-10023,CUST-1017,VIP,VEH-101,Toyota RAV4,SUV,Musanze,2026-10-20,2026-10-24,2026-10-25,55,$220.00,Credit Card,Completed,GPS
+RNT-10024,CUST-1162,Corporate,VEH-104,Toyota HiAce,Van,Kigali,2026-01-26,2026-02-09,2026-02-09,85,1190,Mobile Money,completed,Child Seat
+RNT-10025,CUST-1072,Corporate,VEH-104,Toyota HiAce,Van,Musanze,2026-03-18,2026-03-30,2026-03-31,85,1020,mobile money,Cancelled,Child Seat
+RNT-10026,CUST-1122,Corporate,VEH-104,Toyota HiAce,Van,Kigali,2026-02-28,2026-03-11,2026-03-11,85,935,Bank Transfer,Cancelled,None
+RNT-10027,CUST-1120,Corporate,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-03-01,2026-03-02,,34,34,Cash,Late Return,GPS
+RNT-10028,CUST-1064,Individual,VEH-104,Toyota HiAce,Van,Musanze,2026-08-27,2026-08-30,2026-08-30,85,255,Credit Card,Late Return,None
+RNT-10029,CUST-1064,Corporate,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-03-01,2026-03-02,2026-03-04,78 USD,78,mobile money,Completed,GPS
+RNT-10030,CUST-1061,Individual,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-09-13,2026-09-17,2026-09-16,32,128,Cash,Completed,Child Seat
+RNT-10031,CUST-1098,Corporate,VEH-107,Toyota Yaris,Compact,Kicukiro,2026-08-30,2026-09-04,2026-09-04,32,160,Card,completed,
+RNT-10032,CUST-1125,Individual,VEH-104,Toyota HiAce,Van,Kicukiro,2026-05-01,2026-05-02,2026-05-03,85,85,Card,completed,GPS
+RNT-10033,CUST-1081,Corporate,VEH-101,Toyota RAV4,SUV,musanze,2026-09-24,2026-10-08,2026-10-09,55,770,Credit Card,Completed,Roof Rack
+RNT-10034,CUST-1021,Individual,VEH-102,Toyota Corolla,Saloon,Kigali,10/05/2026,2026-05-17,2026-05-17,38,266,mobile money,Active,Roof Rack
+RNT-10035,CUST-1153,Corporate,VEH-110,Ford Transit,Van,Kigali,2026-08-12,2026-08-23,2026-08-24,90,990,mobile money,completed,"GPS, Insurance"
+RNT-10036,CUST-1067,Individual,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-06-19,2026-06-23,2026-06-23,$34/day,136,Cash,Active,
+RNT-10037,CUST-1166,VIP,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-02-16,2026-02-17,2026-02-17,78,78,mobile money,completed,GPS
+RNT-10038,CUST-1019,Individual,VEH-104,Toyota HiAce,Van,Musanze,2026-05-25,2026-05-28,2026-05-28,85,255,Mobile Money,Active,"GPS, Insurance"
+RNT-10039,CUST-1073,Individual,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-06-13,2026-06-23,2026-06-22,78,780,Card,completed,GPS
+RNT-10040,CUST-1171,Individual,VEH-105,Kia Sportage,SUV,Rubavu,2026-03-04,2026-03-07,2026-03-07,50,150,Mobile Money,Completed,
+RNT-10041,CUST-1142,Individual,VEH-105,Kia Sportage,SUV,Kicukiro,2026-04-27,2026-05-09,2026-05-09,50,600,Credit Card,Late Return,Roof Rack
+RNT-10042,CUST-1126,VIP,VEH-101,Toyota RAV4,SUV,Kigali,2026-08-14,2026-08-28,2026-08-28,55,770,Mobile Money,Completed,"GPS, Insurance"
+RNT-10043,CUST-1034,VIP,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-08-24,2026-09-02,2026-09-04,52,468,Cash,completed,GPS
+RNT-10044,CUST-1029,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,GASABO,2026-01-28,2026-02-11,2026-02-11,110,1540,mobile money,completed,Child Seat
+RNT-10045,CUST-1111,Individual,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-07-15,2026-07-28,2026-07-27,55,715,Mobile Money,Late Return,Child Seat
+RNT-10046,CUST-1175,Individual,VEH-111,Volkswagen Polo,Compact,Kigali,2026-07-10,2026-07-23,2026-07-24,34,$442.00,Cash,completed,
+RNT-10047,CUST-1040,Individual,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-08-09,2026-08-10,2026-08-10,52,52,Card,Late Return,None
+RNT-10048,CUST-1172,Individual,VEH-105,Kia Sportage,SUV,Gasabo,2026-03-06,2026-03-13,2026-03-12,50,350,Mobile Money,Cancelled,Child Seat
+RNT-10049,CUST-1052,Corporate,VEH-106,Nissan X-Trail,SUV,Kicukiro,2026-05-06,2026-05-10,2026-05-10,54,216,Card,Active,None
+RNT-10050,CUST-1085,VIP,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-07-08,2026-07-19,2026-07-20,38,418,Cash,completed,"GPS, Insurance"
+RNT-10051,CUST-1008,Corporate,VEH-105,Kia Sportage,SUV,Musanze,2026-05-25,2026-05-26,2026-05-26,50,50,mobile money,Cancelled,"GPS, Insurance"
+RNT-10052,CUST-1081,Corporate,VEH-110,Ford Transit,Van,Musanze,2026-03-10,2026-03-17,2026-03-18,90,630,Credit Card,Late Return,GPS
+RNT-10053,CUST-1112,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-04-20,2026-04-26,2026-04-26,56,336,Mobile Money,Late Return,Roof Rack
+RNT-10054,CUST-1081,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Kicukiro,2026-09-26,2026-10-01,,$110/day,550,Card,Cancelled,"GPS, Insurance"
+RNT-10055,CUST-1104,VIP,VEH-109,Honda CR-V,SUV,Gasabo,2026-08-13,2026-08-24,2026-08-24,56,616,Card,Active,Roof Rack
+RNT-10056,CUST-1146,VIP,VEH-107,Toyota Yaris,Compact,Musanze,2026-01-10,2026-01-15,2026-01-15,32,160,Credit Card,Cancelled,Roof Rack
+RNT-10057,CUST-1156,VIP,VEH-108,Mitsubishi Montero,4x4,Nyarugenge,2026-08-24,2026-09-04,2026-09-04,78,858,mobile money,Cancelled,
+RNT-10058,CUST-1044,Corporate,VEH-105,Kia Sportage,SUV,Musanze,2026-06-30,2026-07-02,2026-07-01,50 USD,100,Credit Card,Late Return,Child Seat
+RNT-10059,CUST-1051,Individual,VEH-101,Toyota RAV4,SUV,Kigali,2026-05-15,2026-05-23,2026-05-24,55,440,Mobile Money,Cancelled,None
+RNT-10060,CUST-1162,Individual,VEH-104,Toyota HiAce,Van,Rubavu,2026-07-25,2026-08-02,2026-08-02,85,680,Credit Card,Active,
+RNT-10061,CUST-1177,Corporate,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-05-02,2026-05-05,2026-05-04,38,114,Card,completed,None
+RNT-10062,CUST-1013,Individual,VEH-104,Toyota HiAce,Van,Kigali,2026-08-31,2026-09-03,2026-09-02,85,255,Cash,completed,Roof Rack
+RNT-10063,CUST-1153,VIP,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-09-25,2026-10-02,2026-10-01,78,546,mobile money,Cancelled,Child Seat
+RNT-10064,CUST-1122,Corporate,VEH-105,Kia Sportage,SUV,Gasabo,2026-05-31,2026-06-13,2026-06-12,50,650,mobile money,Cancelled,
+RNT-10065,CUST-1062,VIP,VEH-108,Mitsubishi Montero,4x4,Kigali,2026-06-05,2026-06-09,2026-06-09,78,312,Bank Transfer,Late Return,Roof Rack
+RNT-10066,CUST-1021,Individual,VEH-103,Hyundai Tucson,SUV,gasabo,2026-03-29,2026-04-10,2026-04-10,52,624,Mobile Money,Cancelled,None
+RNT-10067,CUST-1085,Individual,VEH-108,Mitsubishi Montero,4x4,Nyarugenge,2026-02-10,2026-02-14,2026-02-13,78,312,Cash,Cancelled,Roof Rack
+RNT-10068,CUST-1179,Corporate,VEH-110,Ford Transit,van,Nyarugenge,13/01/2026,2026-01-19,2026-01-19,90,540,Cash,Cancelled,Roof Rack
+RNT-10069,CUST-1140,Individual,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-05-02,2026-05-07,2026-05-07,85,$425.00,Cash,Completed,None
+RNT-10070,CUST-1087,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-09-06,2026-09-09,2026-09-10,110,330,mobile money,Completed,None
+RNT-10071,CUST-1152,Individual,VEH-111,Volkswagen Polo,Compact,Kigali,2026-02-21,2026-03-04,2026-03-04,34,374,Credit Card,Cancelled,Child Seat
+RNT-10072,CUST-1013,VIP,VEH-107,Toyota Yaris,Compact,Kicukiro,2026-04-28,2026-05-06,2026-05-06,$32/day,256,Bank Transfer,Cancelled,"GPS, Insurance"
+RNT-10073,CUST-1108,VIP,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-01-19,2026-01-31,2026-02-01,38,456,Mobile Money,Late Return,Child Seat
+RNT-10074,CUST-1167,Corporate,VEH-111,Volkswagen Polo,Compact,Kigali,2026-01-25,2026-01-29,2026-01-29,34,136,Mobile Money,completed,Child Seat
+RNT-10075,CUST-1062,Individual,VEH-108,Mitsubishi Montero,4x4,Rubavu,2026-03-09,2026-03-19,2026-03-19,78,780,Cash,Late Return,"GPS, Insurance"
+RNT-10076,CUST-1043,Individual,VEH-110,Ford Transit,Van,Rubavu,2026-03-09,2026-03-22,2026-03-21,90,1170,Credit Card,Late Return,GPS
+RNT-10077,CUST-1149,Corporate,VEH-105,Kia Sportage,SUV,musanze,2026-08-01,2026-08-13,2026-08-13,50,600,Mobile Money,completed,
+RNT-10078,CUST-1161,Individual,VEH-102,Toyota Corolla,Sedan,Rubavu,2026-06-13,2026-06-27,2026-06-29,38,532,mobile money,Completed,Roof Rack
+RNT-10079,CUST-1011,VIP,VEH-109,Honda CR-V,SUV,Nyarugenge,2026-07-18,2026-07-20,2026-07-21,56,112,Card,Late Return,GPS
+RNT-10080,CUST-1108,Corporate,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-07-14,2026-07-25,2026-07-24,38,418,Cash,Active,None
+RNT-10081,CUST-1046,Individual,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-10-12,2026-10-25,,34,442,Cash,Cancelled,None
+RNT-10082,CUST-1152,VIP,VEH-106,Nissan X-Trail,SUV,Gasabo,2026-02-23,2026-02-28,2026-02-28,54,270,Credit Card,Cancelled,Roof Rack
+RNT-10083,CUST-1157,Corporate,VEH-106,Nissan X-Trail,SUV,Kigali,2026-09-20,2026-10-04,2026-10-04,54,756,Credit Card,Cancelled,Child Seat
+RNT-10084,CUST-1091,VIP,VEH-106,Nissan X-Trail,SUV,Kicukiro,2026-05-31,2026-06-09,2026-06-09,54,486,mobile money,Active,GPS
+RNT-10085,CUST-1062,Corporate,VEH-108,Mitsubishi Montero,Four-Wheel Drive,Gasabo,2026-09-10,2026-09-21,2026-09-23,78,858,Cash,Cancelled,GPS
+RNT-10086,CUST-1024,VIP,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-05-14,2026-05-19,2026-05-21,85,425,mobile money,Late Return,None
+RNT-10087,CUST-1142,Individual,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-10-18,2026-10-24,2026-10-24,54 USD,324,Card,Cancelled,"GPS, Insurance"
+RNT-10088,CUST-1079,VIP,VEH-104,Toyota HiAce,Van,kigali city,2026-06-20,2026-06-22,2026-06-24,85,170,mobile money,Active,Child Seat
+RNT-10089,CUST-1056,Corporate,VEH-105,Kia Sportage,SUV,Rubavu,2026-10-05,2026-10-15,2026-10-15,50,500,Mobile Money,Active,"GPS, Insurance"
+RNT-10090,CUST-1059,VIP,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-01-17,2026-01-29,2026-01-30,$52/day,624,Credit Card,Late Return,GPS
+RNT-10091,CUST-1014,Individual,VEH-105,Kia Sportage,SUV,Rubavu,2026-03-15,2026-03-26,2026-03-25,50,550,Cash,Completed,GPS
+RNT-10092,CUST-1147,VIP,VEH-108,Mitsubishi Montero,4x4,Nyarugenge,2026-08-23,2026-08-29,2026-08-29,78,$468.00,Mobile Money,Late Return,None
+RNT-10093,CUST-1030,Corporate,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-02-16,2026-02-26,2026-02-28,32,320,Card,Completed,Child Seat
+RNT-10094,CUST-1039,Individual,VEH-105,Kia Sportage,SUV,Kigali,2026-05-17,2026-05-19,2026-05-20,50,100,Cash,completed,Roof Rack
+RNT-10095,CUST-1159,Individual,VEH-109,Honda CR-V,SUV,Nyarugenge,2026-08-28,2026-09-05,2026-09-05,56,448,mobile money,Cancelled,"GPS, Insurance"
+RNT-10096,CUST-1146,Individual,VEH-101,Toyota RAV4,SUV,Musanze,2026-03-01,2026-03-14,2026-03-14,55,715,Card,Active,"GPS, Insurance"
+RNT-10097,CUST-1170,Corporate,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-04-08,2026-04-17,2026-04-17,52,468,Credit Card,Completed,None
+RNT-10098,CUST-1116,Individual,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-01-26,2026-01-30,2026-01-30,78,312,Card,Late Return,
+RNT-10099,CUST-1117,Corporate,VEH-111,Volkswagen Polo,Compact,gasabo,2026-04-21,2026-04-28,2026-04-28,34,238,mobile money,Active,
+RNT-10100,CUST-1039,VIP,VEH-103,Hyundai Tucson,SUV,Kigali,2026-02-09,2026-02-12,2026-02-11,52,156,Bank Transfer,completed,
+RNT-10101,CUST-1146,VIP,VEH-108,Mitsubishi Montero,4x4,Kigali,2026-09-06,2026-09-18,2026-09-18,78,936,Card,Cancelled,"GPS, Insurance"
+RNT-10102,CUST-1129,Individual,VEH-108,Mitsubishi Montero,4X4,Kigali,30/01/2026,2026-02-06,2026-02-08,78,546,Bank Transfer,completed,"GPS, Insurance"
+RNT-10103,CUST-1007,Corporate,VEH-104,Toyota HiAce,Van,Rubavu,2026-01-20,2026-02-02,2026-02-04,85,1105,Bank Transfer,completed,GPS
+RNT-10104,CUST-1045,Corporate,VEH-109,Honda CR-V,SUV,Rubavu,2026-08-24,2026-08-29,2026-08-29,56,280,mobile money,Cancelled,
+RNT-10105,CUST-1126,Corporate,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-08-07,2026-08-13,2026-08-13,78,468,Card,Completed,Child Seat
+RNT-10106,CUST-1085,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-06-06,2026-06-17,2026-06-17,110,1210,mobile money,Completed,None
+RNT-10107,CUST-1023,VIP,VEH-105,Kia Sportage,SUV,Kicukiro,2026-03-10,2026-03-23,2026-03-23,50,650,mobile money,Completed,
+RNT-10108,CUST-1139,Corporate,VEH-107,Toyota Yaris,Compact,Kigali,2026-04-16,2026-04-25,,$32/day,288,Bank Transfer,completed,None
+RNT-10109,CUST-1161,Corporate,VEH-101,Toyota RAV4,SUV,Gasabo,2026-05-26,2026-06-04,2026-06-04,55,495,Bank Transfer,Cancelled,
+RNT-10110,CUST-1125,Corporate,VEH-101,Toyota RAV4,SUV,Rubavu,2026-04-01,2026-04-06,2026-04-07,55,275,Mobile Money,completed,None
+RNT-10111,CUST-1024,Individual,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-03-11,2026-03-22,2026-03-21,38,418,Credit Card,Cancelled,
+RNT-10112,CUST-1075,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Kicukiro,2026-08-10,2026-08-24,2026-08-24,110,1540,Cash,Active,None
+RNT-10113,CUST-1142,Individual,VEH-107,Toyota Yaris,Compact,Gasabo,2026-09-27,2026-10-09,2026-10-09,32,384,Mobile Money,Late Return,None
+RNT-10114,CUST-1088,Individual,VEH-105,Kia Sportage,SUV,Kigali,2026-06-03,2026-06-15,2026-06-15,50,600,mobile money,completed,
+RNT-10115,CUST-1126,Individual,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-09-14,2026-09-20,2026-09-20,78,$468.00,mobile money,completed,None
+RNT-10116,CUST-1117,VIP,VEH-104,Toyota HiAce,Van,Rubavu,2026-05-12,2026-05-22,2026-05-22,85 USD,850,Credit Card,Cancelled,GPS
+RNT-10117,CUST-1082,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-07-26,2026-08-06,2026-08-05,110,1210,Card,Active,None
+RNT-10118,CUST-1010,Individual,VEH-109,Honda CR-V,SUV,Musanze,2026-06-28,2026-07-12,2026-07-12,56,784,Cash,Completed,Roof Rack
+RNT-10119,CUST-1117,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-03-30,2026-04-01,2026-04-01,110,220,Bank Transfer,Late Return,Roof Rack
+RNT-10120,CUST-1178,Corporate,VEH-111,Volkswagen Polo,Compact,Kigali,2026-06-27,2026-07-11,2026-07-13,34,476,mobile money,Cancelled,"GPS, Insurance"
+RNT-10121,CUST-1161,Corporate,VEH-109,Honda CR-V,SUV,Kigali,2026-05-10,2026-05-21,2026-05-23,56,616,Bank Transfer,Active,
+RNT-10122,CUST-1024,Corporate,VEH-102,Toyota Corolla,Sedan,Rubavu,2026-03-02,2026-03-10,2026-03-10,38,304,Card,Late Return,GPS
+RNT-10123,CUST-1012,VIP,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-07-12,2026-07-18,2026-07-18,55,330,Credit Card,Active,Roof Rack
+RNT-10124,CUST-1106,Individual,VEH-111,Volkswagen Polo,Compact,Gasabo,2026-04-07,2026-04-10,2026-04-10,34,102,mobile money,Cancelled,Roof Rack
+RNT-10125,CUST-1175,Individual,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-03-24,2026-03-28,2026-03-28,78,312,Card,Late Return,None
+RNT-10126,CUST-1066,Corporate,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-10-16,2026-10-19,2026-10-19,$78/day,234,Cash,Late Return,Roof Rack
+RNT-10127,CUST-1077,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Kicukiro,2026-08-31,2026-09-14,2026-09-14,110,1540,Credit Card,Cancelled,None
+RNT-10128,CUST-1028,Individual,VEH-107,Toyota Yaris,Compact,Musanze,2026-07-12,2026-07-22,2026-07-22,32,320,Card,Late Return,GPS
+RNT-10129,CUST-1169,Corporate,VEH-105,Kia Sportage,SUV,Kigali,2026-10-26,2026-11-09,2026-11-11,50,700,Card,Completed,Roof Rack
+RNT-10130,CUST-1128,VIP,VEH-104,Toyota HiAce,Van,Musanze,2026-07-09,2026-07-13,2026-07-15,85,340,Credit Card,completed,"GPS, Insurance"
+RNT-10131,CUST-1174,Individual,VEH-111,Volkswagen Polo,Compact,Kigali,2026-01-30,2026-02-04,2026-02-03,34,170,Cash,Completed,Roof Rack
+RNT-10132,CUST-1094,Individual,VEH-102,Toyota Corolla,Sedan,kicukiro,2026-08-10,2026-08-13,2026-08-13,38,114,Credit Card,completed,"GPS, Insurance"
+RNT-10133,CUST-1136,Individual,VEH-105,Kia Sportage,SUV,Gasabo,2026-05-21,2026-06-04,2026-06-04,50,700,Bank Transfer,Late Return,GPS
+RNT-10134,CUST-1120,Corporate,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-08-01,2026-08-15,2026-08-14,52,728,mobile money,Late Return,GPS
+RNT-10135,CUST-1102,Corporate,VEH-105,Kia Sportage,SUV,Musanze,2026-03-14,2026-03-22,,50,400,Bank Transfer,Late Return,Roof Rack
+RNT-10136,CUST-1098,VIP,VEH-102,Toyota Corolla,Saloon,Gasabo,08/09/2026,2026-09-09,2026-09-10,38,38,mobile money,Late Return,Roof Rack
+RNT-10137,CUST-1057,Corporate,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-06-13,2026-06-24,2026-06-24,34,374,Mobile Money,Active,GPS
+RNT-10138,CUST-1010,VIP,VEH-108,Mitsubishi Montero,4x4,Kigali,2026-02-28,2026-03-04,2026-03-05,78,$312.00,Credit Card,Cancelled,None
+RNT-10139,CUST-1095,Individual,VEH-107,Toyota Yaris,Compact,Musanze,2026-03-30,2026-04-06,2026-04-08,32,224,Mobile Money,Cancelled,Roof Rack
+RNT-10140,CUST-1105,VIP,VEH-101,Toyota RAV4,SUV,Rubavu,2026-07-18,2026-07-22,2026-07-22,55,220,Cash,Active,"GPS, Insurance"
+RNT-10141,CUST-1026,VIP,VEH-109,Honda CR-V,SUV,Rubavu,2026-07-12,2026-07-13,2026-07-13,56,56,Bank Transfer,Active,GPS
+RNT-10142,CUST-1117,Corporate,VEH-111,Volkswagen Polo,Compact,Gasabo,2026-01-20,2026-01-21,2026-01-20,34,34,Bank Transfer,Active,Child Seat
+RNT-10143,CUST-1145,Individual,VEH-102,Toyota Corolla,Sedan,Musanze,2026-04-30,2026-05-14,2026-05-13,38,532,Credit Card,Late Return,Child Seat
+RNT-10144,CUST-1153,Corporate,VEH-105,Kia Sportage,SUV,Gasabo,2026-03-17,2026-03-26,2026-03-26,$50/day,450,Credit Card,Completed,
+RNT-10145,CUST-1007,Individual,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-05-11,2026-05-21,2026-05-21,55 USD,550,Mobile Money,Active,"GPS, Insurance"
+RNT-10146,CUST-1014,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-10-06,2026-10-08,2026-10-10,110,220,Mobile Money,Cancelled,None
+RNT-10147,CUST-1093,Individual,VEH-110,Ford Transit,Van,Kigali,2026-08-29,2026-09-07,2026-09-07,90,810,mobile money,Completed,
+RNT-10148,CUST-1169,Individual,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-01-25,2026-01-26,2026-01-26,50,50,Cash,Cancelled,
+RNT-10149,CUST-1028,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-02-16,2026-02-18,2026-02-18,110,220,mobile money,Active,GPS
+RNT-10150,CUST-1033,VIP,VEH-110,Ford Transit,Van,Rubavu,2026-10-17,2026-10-29,2026-10-29,90,1080,Cash,completed,Roof Rack
+RNT-10151,CUST-1076,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-08-18,2026-08-20,2026-08-19,56,112,Card,Completed,
+RNT-10152,CUST-1167,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-08-18,2026-08-26,2026-08-26,110,880,Cash,Late Return,None
+RNT-10153,CUST-1103,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Kicukiro,2026-08-16,2026-08-22,2026-08-24,110,660,Bank Transfer,Late Return,Child Seat
+RNT-10154,CUST-1176,Corporate,VEH-102,Toyota Corolla,Sedan,Kigali,2026-02-26,2026-03-05,2026-03-05,38,266,Card,Late Return,Child Seat
+RNT-10155,CUST-1143,Corporate,VEH-110,Ford Transit,Van,Musanze,2026-10-24,2026-10-30,2026-11-01,90,540,Mobile Money,Cancelled,"GPS, Insurance"
+RNT-10156,CUST-1171,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Kigali,2026-06-06,2026-06-16,2026-06-16,110,1100,Bank Transfer,Completed,Roof Rack
+RNT-10157,CUST-1130,Individual,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-09-13,2026-09-17,2026-09-16,52,208,Mobile Money,Late Return,Roof Rack
+RNT-10158,CUST-1095,Corporate,VEH-105,Kia Sportage,SUV,Musanze,2026-05-05,2026-05-18,2026-05-18,50,650,mobile money,completed,Roof Rack
+RNT-10159,CUST-1173,Individual,VEH-101,Toyota RAV4,SUV,Musanze,2026-05-26,2026-05-27,2026-05-27,55,55,Bank Transfer,Late Return,"GPS, Insurance"
+RNT-10160,CUST-1090,Corporate,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-10-26,2026-11-06,2026-11-06,52,572,Mobile Money,Active,
+RNT-10161,CUST-1163,Corporate,VEH-102,Toyota Corolla,Sedan,Rubavu,2026-10-08,2026-10-12,2026-10-12,38,$152.00,Cash,Cancelled,"GPS, Insurance"
+RNT-10162,CUST-1041,VIP,VEH-105,Kia Sportage,SUV,Rubavu,2026-06-25,2026-07-08,,$50/day,650,mobile money,completed,GPS
+RNT-10163,CUST-1014,Individual,VEH-103,Hyundai Tucson,SUV,Musanze,2026-02-04,2026-02-15,2026-02-15,52,572,Bank Transfer,Cancelled,
+RNT-10164,CUST-1109,Corporate,VEH-110,Ford Transit,Van,Nyarugenge,2026-08-10,2026-08-15,2026-08-15,90,450,mobile money,Completed,"GPS, Insurance"
+RNT-10165,CUST-1111,Corporate,VEH-105,Kia Sportage,SUV,rubavu,2026-10-06,2026-10-17,2026-10-17,50,550,Mobile Money,Active,None
+RNT-10166,CUST-1154,Corporate,VEH-101,Toyota RAV4,SUV,Gasabo,2026-06-13,2026-06-17,2026-06-16,55,220,Credit Card,Late Return,"GPS, Insurance"
+RNT-10167,CUST-1084,Corporate,VEH-101,Toyota RAV4,SUV,Nyarugenge,2026-08-18,2026-08-21,2026-08-21,55,165,Cash,completed,
+RNT-10168,CUST-1059,Individual,VEH-109,Honda CR-V,SUV,Rubavu,2026-07-10,2026-07-12,2026-07-12,56,112,Card,Completed,None
+RNT-10169,CUST-1005,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-08-17,2026-08-27,2026-08-27,38,380,Card,Cancelled,"GPS, Insurance"
+RNT-10170,CUST-1030,Corporate,VEH-101,Toyota RAV4,suv,Gasabo,02/09/2026,2026-09-16,2026-09-18,55,770,Bank Transfer,Completed,None
+RNT-10171,CUST-1028,Individual,VEH-107,Toyota Yaris,Compact,Musanze,2026-08-03,2026-08-12,2026-08-12,32,288,Cash,Late Return,
+RNT-10172,CUST-1087,Individual,VEH-106,Nissan X-Trail,SUV,Gasabo,2026-02-18,2026-02-27,2026-03-01,54,486,Mobile Money,completed,Roof Rack
+RNT-10173,CUST-1050,VIP,VEH-106,Nissan X-Trail,SUV,Rubavu,2026-03-26,2026-03-30,2026-03-30,54,216,Credit Card,Late Return,Child Seat
+RNT-10174,CUST-1045,Individual,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-02-17,2026-02-20,2026-02-19,52 USD,156,Card,Cancelled,None
+RNT-10175,CUST-1145,Individual,VEH-108,Mitsubishi Montero,4x4,Rubavu,2026-10-26,2026-11-06,2026-11-08,78,858,mobile money,Late Return,
+RNT-10176,CUST-1081,Individual,VEH-108,Mitsubishi Montero,4x4,Kigali City,2026-08-24,2026-09-04,2026-09-04,78,858,Bank Transfer,completed,GPS
+RNT-10177,CUST-1091,Individual,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-09-03,2026-09-11,2026-09-11,38,304,Mobile Money,Late Return,"GPS, Insurance"
+RNT-10178,CUST-1020,Corporate,VEH-110,Ford Transit,Van,Musanze,2026-09-26,2026-10-03,2026-10-03,90,630,mobile money,completed,
+RNT-10179,CUST-1011,Corporate,VEH-110,Ford Transit,Van,Rubavu,2026-04-16,2026-04-22,2026-04-23,90,540,Cash,completed,Child Seat
+RNT-10180,CUST-1016,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-02-22,2026-03-03,2026-03-05,$38/day,342,Credit Card,Completed,Child Seat
+RNT-10181,CUST-1113,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-04-01,2026-04-07,2026-04-07,56,336,Bank Transfer,Cancelled,None
+RNT-10182,CUST-1087,Individual,VEH-101,Toyota RAV4,SUV,Rubavu,2026-06-30,2026-07-02,2026-07-02,55,110,Mobile Money,completed,
+RNT-10183,CUST-1099,VIP,VEH-105,Kia Sportage,SUV,Rubavu,2026-03-27,2026-04-02,2026-04-02,50,300,mobile money,Active,"GPS, Insurance"
+RNT-10184,CUST-1080,Corporate,VEH-103,Hyundai Tucson,SUV,Musanze,2026-02-22,2026-02-27,2026-02-28,52,$260.00,Cash,Late Return,Child Seat
+RNT-10185,CUST-1172,Individual,VEH-102,Toyota Corolla,Sedan,Rubavu,2026-08-14,2026-08-23,2026-08-23,38,342,Mobile Money,Late Return,"GPS, Insurance"
+RNT-10186,CUST-1047,Individual,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-04-18,2026-04-22,2026-04-22,54,216,Credit Card,Completed,"GPS, Insurance"
+RNT-10187,CUST-1026,Individual,VEH-109,Honda CR-V,S.U.V.,Musanze,2026-07-01,2026-07-14,2026-07-15,56,728,Credit Card,completed,None
+RNT-10188,CUST-1040,Individual,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-04-04,2026-04-16,2026-04-16,52,624,Mobile Money,Cancelled,"GPS, Insurance"
+RNT-10189,CUST-1174,Individual,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-06-04,2026-06-17,,78,1014,Card,Cancelled,Child Seat
+RNT-10190,CUST-1137,Individual,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-04-19,2026-04-25,2026-04-27,50,300,mobile money,Cancelled,None
+RNT-10191,CUST-1073,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-08-12,2026-08-15,2026-08-14,56,168,Credit Card,completed,Child Seat
+RNT-10192,CUST-1065,Corporate,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-07-19,2026-07-28,2026-07-28,34,306,Card,completed,GPS
+RNT-10193,CUST-1073,Corporate,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-08-28,2026-09-06,2026-09-06,52,468,Cash,Completed,Child Seat
+RNT-10194,CUST-1116,VIP,VEH-101,Toyota RAV4,SUV,Nyarugenge,2026-02-06,2026-02-13,2026-02-14,55,385,Bank Transfer,Active,None
+RNT-10195,CUST-1021,VIP,VEH-104,Toyota HiAce,Van,Kigali,2026-06-22,2026-06-24,2026-06-23,85,170,Card,Late Return,Child Seat
+RNT-10196,CUST-1036,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-03-22,2026-04-04,2026-04-06,50,650,Cash,Cancelled,Roof Rack
+RNT-10197,CUST-1002,Corporate,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-04-30,2026-05-14,2026-05-14,55,770,mobile money,completed,Roof Rack
+RNT-10198,CUST-1109,Corporate,VEH-105,Kia Sportage,SUV,gasabo,2026-03-13,2026-03-14,2026-03-14,$50/day,50,Cash,completed,None
+RNT-10199,CUST-1017,Corporate,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-10-11,2026-10-12,2026-10-14,78,78,mobile money,completed,Child Seat
+RNT-10200,CUST-1037,VIP,VEH-107,Toyota Yaris,Compact,Kigali,2026-07-09,2026-07-13,2026-07-14,32,128,Cash,Active,
+RNT-10201,CUST-1172,Corporate,VEH-109,Honda CR-V,SUV,Kicukiro,2026-02-13,2026-02-22,2026-02-23,56,504,mobile money,completed,Roof Rack
+RNT-10202,CUST-1006,Corporate,VEH-108,Mitsubishi Montero,4x4,Kigali,2026-07-27,2026-08-02,2026-08-02,78,468,Card,Completed,"GPS, Insurance"
+RNT-10203,CUST-1018,VIP,VEH-104,Toyota HiAce,Van,Rubavu,2026-03-04,2026-03-17,2026-03-18,85 USD,1105,Card,Late Return,Child Seat
+RNT-10204,CUST-1012,VIP,VEH-109,Honda CR-V,suv,Rubavu,09/04/2026,2026-04-23,2026-04-22,56,784,Card,Cancelled,
+RNT-10205,CUST-1123,Individual,VEH-103,Hyundai Tucson,SUV,Kigali,2026-09-01,2026-09-02,2026-09-02,52,52,Credit Card,Completed,Child Seat
+RNT-10206,CUST-1011,VIP,VEH-105,Kia Sportage,SUV,Musanze,2026-08-01,2026-08-15,2026-08-16,50,700,Cash,Late Return,GPS
+RNT-10207,CUST-1166,Individual,VEH-105,Kia Sportage,SUV,Kicukiro,2026-02-03,2026-02-17,2026-02-19,50,$700.00,Bank Transfer,Late Return,GPS
+RNT-10208,CUST-1095,Corporate,VEH-107,Toyota Yaris,Compact,Rubavu,2026-08-23,2026-08-30,2026-08-30,32,224,Credit Card,Cancelled,
+RNT-10209,CUST-1128,VIP,VEH-109,Honda CR-V,SUV,Kicukiro,2026-08-15,2026-08-17,2026-08-17,56,112,mobile money,Active,Roof Rack
+RNT-10210,CUST-1076,VIP,VEH-102,Toyota Corolla,Sedan,Kigali,2026-06-26,2026-07-07,2026-07-07,38,418,Bank Transfer,Cancelled,Roof Rack
+RNT-10211,CUST-1110,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-07-08,2026-07-16,2026-07-16,110,880,Card,Late Return,Roof Rack
+RNT-10212,CUST-1112,VIP,VEH-111,Volkswagen Polo,Compact,Kigali,2026-02-17,2026-02-28,2026-03-02,34,374,Cash,Late Return,Roof Rack
+RNT-10213,CUST-1174,Individual,VEH-101,Toyota RAV4,SUV,Gasabo,2026-08-22,2026-08-23,2026-08-23,55,55,Mobile Money,Active,
+RNT-10214,CUST-1094,VIP,VEH-107,Toyota Yaris,Compact,Musanze,2026-01-26,2026-02-05,2026-02-05,32,320,Card,Cancelled,"GPS, Insurance"
+RNT-10215,CUST-1096,Corporate,VEH-102,Toyota Corolla,Sedan,Musanze,2026-03-21,2026-03-30,2026-03-30,38,342,Cash,Late Return,
+RNT-10216,CUST-1072,Individual,VEH-102,Toyota Corolla,Sedan,Kigali,2026-04-15,2026-04-23,,$38/day,304,mobile money,Cancelled,Roof Rack
+RNT-10217,CUST-1031,VIP,VEH-105,Kia Sportage,SUV,Rubavu,2026-08-26,2026-08-30,2026-08-31,50,200,Bank Transfer,Cancelled,Child Seat
+RNT-10218,CUST-1032,Individual,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-04-08,2026-04-20,2026-04-20,38,456,Mobile Money,Late Return,
+RNT-10219,CUST-1089,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-06-07,2026-06-12,2026-06-11,56,280,Credit Card,Active,"GPS, Insurance"
+RNT-10220,CUST-1131,Individual,VEH-102,Toyota Corolla,Sedan,Gasabo,2026-05-11,2026-05-24,2026-05-24,38,494,Mobile Money,Late Return,Roof Rack
+RNT-10221,CUST-1147,VIP,VEH-108,Mitsubishi Montero,Four-Wheel Drive,Gasabo,2026-02-23,2026-02-25,2026-02-25,78,156,Cash,Cancelled,Roof Rack
+RNT-10222,CUST-1106,Corporate,VEH-110,Ford Transit,Van,Kigali,2026-03-15,2026-03-21,2026-03-23,90,540,Mobile Money,Cancelled,None
+RNT-10223,CUST-1175,Individual,VEH-106,Nissan X-Trail,SUV,Gasabo,2026-10-19,2026-10-30,2026-10-31,54,594,Credit Card,Active,None
+RNT-10224,CUST-1129,Corporate,VEH-102,Toyota Corolla,Sedan,Musanze,2026-03-29,2026-04-03,2026-04-03,38,190,Credit Card,Late Return,
+RNT-10225,CUST-1058,VIP,VEH-109,Honda CR-V,SUV,Kicukiro,2026-02-19,2026-02-24,2026-02-24,56,280,Card,completed,"GPS, Insurance"
+RNT-10226,CUST-1033,VIP,VEH-110,Ford Transit,Van,Musanze,2026-02-26,2026-03-07,2026-03-09,90,810,Credit Card,completed,Roof Rack
+RNT-10227,CUST-1040,Individual,VEH-111,Volkswagen Polo,Compact,Musanze,2026-07-01,2026-07-15,2026-07-16,34,476,Mobile Money,Completed,GPS
+RNT-10228,CUST-1012,Individual,VEH-105,Kia Sportage,SUV,Rubavu,2026-04-27,2026-05-10,2026-05-11,50,650,Cash,completed,
+RNT-10229,CUST-1008,Corporate,VEH-111,Volkswagen Polo,Compact,Musanze,2026-06-07,2026-06-18,2026-06-18,34,374,Cash,Active,
+RNT-10230,CUST-1104,VIP,VEH-108,Mitsubishi Montero,4x4,Kigali,2026-02-09,2026-02-12,2026-02-12,78,$234.00,Cash,Cancelled,None
+RNT-10231,CUST-1053,VIP,VEH-110,Ford Transit,Van,gasabo,2026-06-22,2026-07-04,2026-07-03,90,1080,Bank Transfer,Cancelled,Child Seat
+RNT-10232,CUST-1095,Individual,VEH-109,Honda CR-V,SUV,Kigali,2026-06-22,2026-06-26,2026-06-26,56 USD,224,Mobile Money,Late Return,None
+RNT-10233,CUST-1064,Individual,VEH-102,Toyota Corolla,Sedan,Kigali,2026-06-07,2026-06-14,2026-06-13,38,266,mobile money,Cancelled,Child Seat
+RNT-10234,CUST-1041,VIP,VEH-110,Ford Transit,Van,Rubavu,2026-06-19,2026-06-23,2026-06-22,$90/day,360,Credit Card,Cancelled,Roof Rack
+RNT-10235,CUST-1120,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-01-21,2026-01-23,2026-01-23,50,100,mobile money,Cancelled,Child Seat
+RNT-10236,CUST-1056,Individual,VEH-106,Nissan X-Trail,SUV,Kigali,2026-02-04,2026-02-09,2026-02-09,54,270,mobile money,Cancelled,"GPS, Insurance"
+RNT-10237,CUST-1138,Corporate,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-03-19,2026-03-24,2026-03-26,38,190,Bank Transfer,Cancelled,"GPS, Insurance"
+RNT-10238,CUST-1012,Corporate,VEH-101,Toyota RAV4,S.U.V.,Musanze,19/04/2026,2026-04-25,2026-04-26,55,330,Bank Transfer,Completed,None
+RNT-10239,CUST-1130,Corporate,VEH-109,Honda CR-V,SUV,Kicukiro,2026-03-11,2026-03-14,2026-03-14,56,168,Cash,Late Return,"GPS, Insurance"
+RNT-10240,CUST-1143,VIP,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-09-27,2026-10-04,2026-10-05,52,364,Mobile Money,Completed,GPS
+RNT-10241,CUST-1036,VIP,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-08-31,2026-09-03,2026-09-04,78,234,mobile money,Active,"GPS, Insurance"
+RNT-10242,CUST-1157,VIP,VEH-103,Hyundai Tucson,SUV,Nyarugenge Dist,2026-06-12,2026-06-22,2026-06-22,52,520,mobile money,completed,Roof Rack
+RNT-10243,CUST-1126,Individual,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-01-18,2026-01-24,,50,300,Bank Transfer,Completed,None
+RNT-10244,CUST-1150,VIP,VEH-112,Toyota Land Cruiser Prado,4x4,Rubavu,2026-01-23,2026-02-02,2026-02-02,110,1100,Bank Transfer,completed,Roof Rack
+RNT-10245,CUST-1059,Corporate,VEH-110,Ford Transit,Van,Nyarugenge,2026-04-07,2026-04-16,2026-04-18,90,810,Card,completed,None
+RNT-10246,CUST-1038,Individual,VEH-101,Toyota RAV4,SUV,Musanze,2026-03-07,2026-03-11,2026-03-11,55,220,Cash,Late Return,None
+RNT-10247,CUST-1039,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-08-08,2026-08-17,2026-08-16,110,990,mobile money,Cancelled,
+RNT-10248,CUST-1016,Individual,VEH-109,Honda CR-V,SUV,Gasabo,2026-10-24,2026-10-30,2026-11-01,56,336,Cash,completed,None
+RNT-10249,CUST-1081,Individual,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-07-04,2026-07-13,2026-07-13,78,702,Card,Late Return,Roof Rack
+RNT-10250,CUST-1124,Individual,VEH-104,Toyota HiAce,Van,Kicukiro,2026-10-22,2026-10-27,2026-10-27,85,425,Bank Transfer,Late Return,
+RNT-10251,CUST-1054,Corporate,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-07-07,2026-07-16,2026-07-15,54,486,Card,Late Return,"GPS, Insurance"
+RNT-10252,CUST-1032,Individual,VEH-111,Volkswagen Polo,Compact,Musanze,2026-07-23,2026-07-30,2026-07-29,$34/day,238,Bank Transfer,Active,"GPS, Insurance"
+RNT-10253,CUST-1011,VIP,VEH-112,Toyota Land Cruiser Prado,4x4,KGL,2026-08-24,2026-09-04,2026-09-04,110,$1210.00,Card,Cancelled,Child Seat
+RNT-10254,CUST-1052,Individual,VEH-105,Kia Sportage,SUV,Musanze,2026-05-29,2026-06-01,2026-06-01,50,150,mobile money,completed,Child Seat
+RNT-10255,CUST-1063,Corporate,VEH-111,Volkswagen Polo,Hatchback,Gasabo,2026-05-09,2026-05-10,2026-05-10,34,34,Cash,Late Return,
+RNT-10256,CUST-1121,Corporate,VEH-111,Volkswagen Polo,Compact,Gasabo,2026-01-12,2026-01-21,2026-01-21,34,306,Cash,Cancelled,None
+RNT-10257,CUST-1167,Individual,VEH-105,Kia Sportage,SUV,Kicukiro,2026-06-05,2026-06-16,2026-06-16,50,550,Mobile Money,completed,Child Seat
+RNT-10258,CUST-1137,Corporate,VEH-103,Hyundai Tucson,SUV,Nyarugenge,2026-04-10,2026-04-11,2026-04-10,52,52,Cash,Cancelled,Child Seat
+RNT-10259,CUST-1075,Corporate,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-10-27,2026-11-06,2026-11-06,55,550,Bank Transfer,Late Return,None
+RNT-10260,CUST-1165,Individual,VEH-109,Honda CR-V,SUV,Nyarugenge,2026-03-19,2026-04-02,2026-04-03,56,784,Cash,Late Return,Child Seat
+RNT-10261,CUST-1029,VIP,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-09-01,2026-09-12,2026-09-12,52 USD,572,Card,Active,GPS
+RNT-10262,CUST-1087,VIP,VEH-110,Ford Transit,Van,Rubavu,2026-04-18,2026-04-21,2026-04-22,90,270,Card,Cancelled,None
+RNT-10263,CUST-1132,VIP,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-02-27,2026-03-02,2026-03-02,38,114,Cash,Late Return,Child Seat
+RNT-10264,CUST-1002,VIP,VEH-107,Toyota Yaris,Compact,gasabo,2026-05-26,2026-06-01,2026-06-01,32,192,mobile money,completed,GPS
+RNT-10265,CUST-1067,VIP,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-02-10,2026-02-21,2026-02-21,110,1210,Cash,Late Return,Child Seat
+RNT-10266,CUST-1104,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Kicukiro,2026-03-11,2026-03-22,2026-03-22,110,1210,Bank Transfer,completed,Child Seat
+RNT-10267,CUST-1057,Individual,VEH-108,Mitsubishi Montero,4x4,Gasabo,2026-08-30,2026-09-11,2026-09-12,78,936,Bank Transfer,Cancelled,
+RNT-10268,CUST-1141,Corporate,VEH-109,Honda CR-V,SUV,Rubavu,2026-05-01,2026-05-14,2026-05-14,56,728,Card,completed,GPS
+RNT-10269,CUST-1135,Corporate,VEH-109,Honda CR-V,SUV,Rubavu,2026-07-14,2026-07-16,2026-07-17,56,112,Mobile Money,Completed,Roof Rack
+RNT-10270,CUST-1130,Individual,VEH-110,Ford Transit,Van,Musanze,2026-03-27,2026-03-30,,$90/day,270,Bank Transfer,completed,None
+RNT-10271,CUST-1030,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Musanze,2026-09-17,2026-09-19,2026-09-20,110,220,Cash,Completed,None
+RNT-10272,CUST-1034,Individual,VEH-107,Toyota Yaris,compact,Musanze,08/02/2026,2026-02-17,2026-02-17,32,288,Card,Late Return,
+RNT-10273,CUST-1006,Corporate,VEH-105,Kia Sportage,SUV,Kigali,2026-05-01,2026-05-11,2026-05-11,50,500,Mobile Money,Cancelled,"GPS, Insurance"
+RNT-10274,CUST-1180,Corporate,VEH-109,Honda CR-V,SUV,Kigali,2026-02-14,2026-02-22,2026-02-22,56,448,Bank Transfer,Cancelled,Child Seat
+RNT-10275,CUST-1035,Corporate,VEH-106,Nissan X-Trail,SUV,nyarugenge,2026-07-22,2026-07-29,2026-07-29,54,378,Card,completed,Child Seat
+RNT-10276,CUST-1168,VIP,VEH-102,Toyota Corolla,Sedan,Gasabo,2026-10-12,2026-10-19,2026-10-20,38,$266.00,Credit Card,Active,GPS
+RNT-10277,CUST-1006,VIP,VEH-108,Mitsubishi Montero,4x4,Rubavu,2026-10-15,2026-10-22,2026-10-23,78,546,Cash,Active,Child Seat
+RNT-10278,CUST-1118,VIP,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-04-16,2026-04-28,2026-04-27,52,624,Mobile Money,Completed,
+RNT-10279,CUST-1108,Individual,VEH-101,Toyota RAV4,SUV,Gasabo,2026-04-25,2026-04-27,2026-04-27,55,110,mobile money,Completed,None
+RNT-10280,CUST-1154,Corporate,VEH-104,Toyota HiAce,Van,Rubavu,2026-02-01,2026-02-08,2026-02-08,85,595,Credit Card,completed,Child Seat
+RNT-10281,CUST-1015,Individual,VEH-109,Honda CR-V,SUV,Kicukiro,2026-05-09,2026-05-23,2026-05-25,56,784,mobile money,Late Return,Roof Rack
+RNT-10282,CUST-1154,VIP,VEH-104,Toyota HiAce,Van,Kicukiro,2026-03-24,2026-04-04,2026-04-05,85,935,Credit Card,Cancelled,"GPS, Insurance"
+RNT-10283,CUST-1071,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-04-09,2026-04-20,2026-04-22,56,616,Cash,completed,None
+RNT-10284,CUST-1013,VIP,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-07-24,2026-08-06,2026-08-07,34,442,Bank Transfer,Cancelled,None
+RNT-10285,CUST-1039,VIP,VEH-107,Toyota Yaris,Compact,Gasabo,2026-10-12,2026-10-20,2026-10-20,32,256,Credit Card,Late Return,
+RNT-10286,CUST-1037,Corporate,VEH-101,Toyota RAV4,SUV,musanze,2026-08-11,2026-08-20,2026-08-21,55,495,Credit Card,Cancelled,Child Seat
+RNT-10287,CUST-1066,Individual,VEH-106,Nissan X-Trail,SUV,Rubavu,2026-02-19,2026-02-27,2026-02-26,54,432,Bank Transfer,Completed,Roof Rack
+RNT-10288,CUST-1049,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-01-30,2026-02-13,2026-02-13,$50/day,700,Credit Card,completed,
+RNT-10289,CUST-1172,Individual,VEH-104,Toyota HiAce,van,Gasabo,2026-06-29,2026-07-04,2026-07-04,85,425,Credit Card,Active,
+RNT-10290,CUST-1031,Corporate,VEH-104,Toyota HiAce,Van,Rubavu,2026-04-24,2026-05-01,2026-05-01,85 USD,595,mobile money,Late Return,"GPS, Insurance"
+RNT-10291,CUST-1098,Corporate,VEH-109,Honda CR-V,SUV,Rubavu,2026-07-12,2026-07-17,2026-07-17,56,280,Bank Transfer,completed,None
+RNT-10292,CUST-1120,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-06-22,2026-06-26,2026-06-26,110,440,Bank Transfer,Cancelled,GPS
+RNT-10293,CUST-1145,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-01-18,2026-01-23,2026-01-24,110,550,mobile money,completed,
+RNT-10294,CUST-1107,VIP,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-06-27,2026-07-01,2026-07-01,52,208,mobile money,Active,None
+RNT-10295,CUST-1141,VIP,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-09-18,2026-09-26,2026-09-26,50,400,Card,Late Return,Child Seat
+RNT-10296,CUST-1036,Individual,VEH-108,Mitsubishi Montero,4x4,Gasabo,2026-10-14,2026-10-25,2026-10-25,78,858,mobile money,Completed,GPS
+RNT-10297,CUST-1172,Corporate,VEH-101,Toyota RAV4,SUV,Nyarugenge,2026-05-08,2026-05-10,,55,110,Card,Active,GPS
+RNT-10298,CUST-1056,Individual,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-02-09,2026-02-19,2026-02-21,78,780,Card,completed,None
+RNT-10299,CUST-1169,Corporate,VEH-101,Toyota RAV4,SUV,Kigali,2026-10-09,2026-10-18,2026-10-18,55,$495.00,Mobile Money,Completed,Roof Rack
+RNT-10300,CUST-1071,Individual,VEH-105,Kia Sportage,SUV,Kigali,2026-09-24,2026-10-08,2026-10-10,50,700,Card,Cancelled,Child Seat
+RNT-10301,CUST-1028,Corporate,VEH-109,Honda CR-V,SUV,Gasabo,2026-05-13,2026-05-17,2026-05-18,56,224,mobile money,Late Return,"GPS, Insurance"
+RNT-10302,CUST-1069,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-08-05,2026-08-13,2026-08-14,38,304,Credit Card,Active,"GPS, Insurance"
+RNT-10303,CUST-1176,Corporate,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-01-26,2026-01-28,2026-01-28,34,68,Cash,Cancelled,Roof Rack
+RNT-10304,CUST-1122,Corporate,VEH-111,Volkswagen Polo,Compact,Kigali,2026-04-07,2026-04-09,2026-04-09,34,68,Cash,Late Return,Roof Rack
+RNT-10305,CUST-1025,Individual,VEH-101,Toyota RAV4,SUV,Gasabo,2026-04-28,2026-05-12,2026-05-14,55,770,mobile money,Cancelled,"GPS, Insurance"
+RNT-10306,CUST-1012,Corporate,VEH-111,Volkswagen Polo,compact,Musanze,25/10/2026,2026-11-05,2026-11-05,$34/day,374,Credit Card,Late Return,GPS
+RNT-10307,CUST-1054,Individual,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-08-01,2026-08-03,2026-08-03,52,104,Credit Card,completed,Child Seat
+RNT-10308,CUST-1146,Corporate,VEH-111,Volkswagen Polo,Compact,musanze,2026-07-25,2026-08-07,2026-08-09,34,442,Credit Card,Completed,Roof Rack
+RNT-10309,CUST-1089,Corporate,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-05-08,2026-05-22,2026-05-22,38,532,Bank Transfer,completed,Roof Rack
+RNT-10310,CUST-1153,Corporate,VEH-106,Nissan X-Trail,SUV,Kigali,2026-05-29,2026-06-11,2026-06-11,54,702,Cash,Active,"GPS, Insurance"
+RNT-10311,CUST-1142,Corporate,VEH-107,Toyota Yaris,Compact,Gasabo,2026-07-23,2026-07-25,2026-07-24,32,64,mobile money,Late Return,Child Seat
+RNT-10312,CUST-1019,Corporate,VEH-105,Kia Sportage,SUV,Gasabo,2026-07-23,2026-08-04,2026-08-03,50,600,Card,Active,
+RNT-10313,CUST-1100,VIP,VEH-106,Nissan X-Trail,SUV,Kigali,2026-02-25,2026-02-26,2026-02-26,54,54,Cash,Late Return,"GPS, Insurance"
+RNT-10314,CUST-1027,Individual,VEH-102,Toyota Corolla,Sedan,Gasabo,2026-08-18,2026-08-26,2026-08-27,38,304,mobile money,completed,None
+RNT-10315,CUST-1027,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-10-20,2026-10-22,2026-10-23,38,76,mobile money,Late Return,None
+RNT-10316,CUST-1004,VIP,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-02-22,2026-03-06,2026-03-07,32,384,Credit Card,completed,Roof Rack
+RNT-10317,CUST-1044,Corporate,VEH-103,Hyundai Tucson,SUV,Gasabo,2026-05-27,2026-06-01,2026-06-01,52,260,Cash,Active,GPS
+RNT-10318,CUST-1043,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-06-12,2026-06-20,2026-06-19,50,400,Mobile Money,Late Return,"GPS, Insurance"
+RNT-10319,CUST-1064,Corporate,VEH-110,Ford Transit,Van,Musanze,2026-09-01,2026-09-03,2026-09-03,90 USD,180,Bank Transfer,Completed,None
+RNT-10320,CUST-1086,Individual,VEH-107,Toyota Yaris,Compact,Kicukiro,2026-08-23,2026-08-29,2026-08-29,32,192,Card,completed,Child Seat
+RNT-10321,CUST-1077,VIP,VEH-110,Ford Transit,Van,Rubavu,2026-04-22,2026-04-30,2026-04-30,90,720,Credit Card,Cancelled,"GPS, Insurance"
+RNT-10322,CUST-1075,Corporate,VEH-110,Ford Transit,Van,Gasabo,2026-06-25,2026-07-02,2026-07-02,90,$630.00,Cash,Late Return,GPS
+RNT-10323,CUST-1145,Individual,VEH-110,Ford Transit,Minivan,Gasabo,2026-10-18,2026-10-19,2026-10-21,90,90,Cash,Active,None
+RNT-10324,CUST-1075,Corporate,VEH-107,Toyota Yaris,Compact,Rubavu,2026-09-22,2026-09-25,,$32/day,96,Card,Late Return,Child Seat
+RNT-10325,CUST-1065,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-07-22,2026-07-24,2026-07-24,110,220,mobile money,Cancelled,Roof Rack
+RNT-10326,CUST-1103,Individual,VEH-109,Honda CR-V,SUV,Rubavu,2026-08-12,2026-08-21,2026-08-21,56,504,Bank Transfer,completed,Roof Rack
+RNT-10327,CUST-1164,Corporate,VEH-102,Toyota Corolla,Sedan,Gasabo,2026-07-10,2026-07-13,2026-07-15,38,114,mobile money,Completed,Roof Rack
+RNT-10328,CUST-1166,Corporate,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-03-05,2026-03-06,2026-03-06,54,54,Bank Transfer,Active,Roof Rack
+RNT-10329,CUST-1133,Individual,VEH-110,Ford Transit,Van,Rubavu,2026-05-03,2026-05-11,2026-05-11,90,720,Cash,Cancelled,
+RNT-10330,CUST-1151,Individual,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-09-14,2026-09-16,2026-09-16,52,104,Cash,Completed,GPS
+RNT-10331,CUST-1037,VIP,VEH-105,Kia Sportage,SUV,Kicukiro,2026-08-31,2026-09-13,2026-09-13,50,650,mobile money,Cancelled,"GPS, Insurance"
+RNT-10332,CUST-1122,Corporate,VEH-108,Mitsubishi Montero,4x4,Rubavu,2026-08-29,2026-09-04,2026-09-04,78,468,Bank Transfer,Completed,
+RNT-10333,CUST-1030,Corporate,VEH-106,Nissan X-Trail,SUV,Rubavu,2026-03-06,2026-03-17,2026-03-16,54,594,Credit Card,Active,Roof Rack
+RNT-10334,CUST-1045,Individual,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-10-23,2026-10-30,2026-10-30,52,364,Credit Card,Cancelled,
+RNT-10335,CUST-1048,Individual,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-08-19,2026-08-26,2026-08-26,34,238,Card,completed,Child Seat
+RNT-10336,CUST-1116,Individual,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-01-12,2026-01-24,2026-01-24,32,384,Credit Card,Late Return,
+RNT-10337,CUST-1017,Individual,VEH-102,Toyota Corolla,Sedan,Musanze,2026-04-15,2026-04-21,2026-04-21,38,228,Credit Card,Cancelled,GPS
+RNT-10338,CUST-1068,Corporate,VEH-109,Honda CR-V,SUV,Rubavu,2026-06-19,2026-06-29,2026-06-29,56,560,mobile money,Cancelled,Roof Rack
+RNT-10339,CUST-1030,VIP,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-04-08,2026-04-22,2026-04-24,54,756,Card,Late Return,Roof Rack
+RNT-10340,CUST-1152,Corporate,VEH-111,Volkswagen Polo,Compact,Kicukiro,11/03/2026,2026-03-15,2026-03-15,34,136,Mobile Money,Active,"GPS, Insurance"
+RNT-10341,CUST-1178,Individual,VEH-109,Honda CR-V,SUV,nyarugenge,2026-03-21,2026-03-31,2026-03-31,56,560,Cash,Active,None
+RNT-10342,CUST-1163,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Rubavu,2026-04-08,2026-04-17,2026-04-17,$110/day,990,Cash,Late Return,Child Seat
+RNT-10343,CUST-1048,VIP,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-02-06,2026-02-20,2026-02-20,78,1092,Mobile Money,Cancelled,Child Seat
+RNT-10344,CUST-1050,Corporate,VEH-109,Honda CR-V,SUV,Musanze,2026-09-20,2026-09-27,2026-09-29,56,392,Cash,Cancelled,
+RNT-10345,CUST-1114,Corporate,VEH-103,Hyundai Tucson,SUV,Kigali,2026-10-26,2026-10-27,2026-10-26,52,$52.00,Credit Card,Late Return,GPS
+RNT-10346,CUST-1071,Individual,VEH-109,Honda CR-V,SUV,Kicukiro,2026-04-06,2026-04-19,2026-04-19,56,728,mobile money,Cancelled,Roof Rack
+RNT-10347,CUST-1131,Corporate,VEH-110,Ford Transit,Van,Kigali,2026-05-27,2026-06-09,2026-06-10,90,1170,Bank Transfer,completed,GPS
+RNT-10348,CUST-1113,Individual,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-03-03,2026-03-15,2026-03-14,85 USD,1020,Card,Active,"GPS, Insurance"
+RNT-10349,CUST-1009,Corporate,VEH-105,Kia Sportage,SUV,Kicukiro,2026-02-23,2026-03-03,2026-03-02,50,400,Mobile Money,Active,Child Seat
+RNT-10350,CUST-1151,VIP,VEH-112,Toyota Land Cruiser Prado,4x4,Musanze,2026-08-17,2026-08-20,2026-08-21,110,330,Credit Card,Active,Child Seat
+RNT-10351,CUST-1016,Individual,VEH-106,Nissan X-Trail,SUV,Musanze,2026-06-02,2026-06-12,,54,540,mobile money,Active,"GPS, Insurance"
+RNT-10352,CUST-1075,VIP,VEH-110,Ford Transit,Van,Kicukiro Dist.,2026-02-27,2026-03-02,2026-03-01,90,270,Cash,Completed,"GPS, Insurance"
+RNT-10353,CUST-1168,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-05-17,2026-05-20,2026-05-22,110,330,Bank Transfer,Active,
+RNT-10354,CUST-1101,Corporate,VEH-103,Hyundai Tucson,SUV,Musanze,2026-05-27,2026-06-07,2026-06-07,52,572,Cash,Cancelled,GPS
+RNT-10355,CUST-1163,Corporate,VEH-107,Toyota Yaris,Compact,Musanze,2026-06-01,2026-06-13,2026-06-13,32,384,Cash,Cancelled,"GPS, Insurance"
+RNT-10356,CUST-1149,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Kigali,2026-09-01,2026-09-12,2026-09-14,110,1210,Card,Late Return,GPS
+RNT-10357,CUST-1137,Corporate,VEH-104,Toyota HiAce,van,Gasabo,2026-09-20,2026-09-25,2026-09-25,85,425,Bank Transfer,Late Return,Roof Rack
+RNT-10358,CUST-1148,Individual,VEH-110,Ford Transit,Van,Nyarugenge,2026-07-04,2026-07-15,2026-07-14,90,990,Mobile Money,Completed,GPS
+RNT-10359,CUST-1161,Corporate,VEH-101,Toyota RAV4,SUV,Kigali,2026-03-31,2026-04-08,2026-04-08,55,440,Mobile Money,Cancelled,Child Seat
+RNT-10360,CUST-1177,Individual,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-04-01,2026-04-15,2026-04-15,$34/day,476,Mobile Money,Late Return,"GPS, Insurance"
+RNT-10361,CUST-1022,VIP,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-04-04,2026-04-05,2026-04-05,34,34,Card,Late Return,
+RNT-10362,CUST-1180,Individual,VEH-107,Toyota Yaris,Compact,Rubavu,2026-02-25,2026-03-09,2026-03-09,32,384,Mobile Money,Active,None
+RNT-10363,CUST-1020,Individual,VEH-110,Ford Transit,Van,GASABO,2026-08-25,2026-08-26,2026-08-26,90,90,Card,Late Return,GPS
+RNT-10364,CUST-1109,Individual,VEH-108,Mitsubishi Montero,4x4,Kigali,2026-05-07,2026-05-14,2026-05-14,78,546,Card,Completed,GPS
+RNT-10365,CUST-1081,VIP,VEH-105,Kia Sportage,SUV,Gasabo,2026-07-24,2026-08-06,2026-08-05,50,650,Credit Card,Active,GPS
+RNT-10366,CUST-1136,Individual,VEH-101,Toyota RAV4,SUV,Musanze,2026-04-04,2026-04-12,2026-04-12,55,440,Card,Active,
+RNT-10367,CUST-1039,Corporate,VEH-110,Ford Transit,Van,Rubavu,2026-08-24,2026-09-07,2026-09-07,90,1260,Mobile Money,Completed,Child Seat
+RNT-10368,CUST-1032,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-07-08,2026-07-15,2026-07-15,110,$770.00,Credit Card,Active,"GPS, Insurance"
+RNT-10369,CUST-1166,Corporate,VEH-104,Toyota HiAce,Van,Musanze,2026-06-04,2026-06-17,2026-06-19,85,1105,Mobile Money,Late Return,Child Seat
+RNT-10370,CUST-1133,Individual,VEH-109,Honda CR-V,SUV,Gasabo,2026-07-29,2026-08-03,2026-08-05,56,280,Mobile Money,Active,None
+RNT-10371,CUST-1099,Corporate,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-02-15,2026-02-24,2026-02-24,85,765,Bank Transfer,Late Return,Child Seat
+RNT-10372,CUST-1100,Individual,VEH-107,Toyota Yaris,Compact,Kicukiro,2026-10-16,2026-10-27,2026-10-27,32,352,Cash,Completed,GPS
+RNT-10373,CUST-1151,Corporate,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-04-30,2026-05-01,2026-05-01,55,55,Cash,completed,"GPS, Insurance"
+RNT-10374,CUST-1161,Individual,VEH-107,Toyota Yaris,compact,rubavu,21/02/2026,2026-03-04,2026-03-05,32,352,mobile money,completed,Child Seat
+RNT-10375,CUST-1072,Corporate,VEH-105,Kia Sportage,SUV,Kigali,2026-09-28,2026-10-02,2026-10-01,50,200,Credit Card,completed,"GPS, Insurance"
+RNT-10376,CUST-1101,Individual,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-02-12,2026-02-17,2026-02-19,34,170,Cash,Active,GPS
+RNT-10377,CUST-1063,Corporate,VEH-107,Toyota Yaris,Compact,Kigali,2026-08-30,2026-09-09,2026-09-10,32 USD,320,Mobile Money,Late Return,
+RNT-10378,CUST-1169,Individual,VEH-102,Toyota Corolla,Sedan,Kigali,2026-03-21,2026-04-02,,$38/day,456,Mobile Money,Active,None
+RNT-10379,CUST-1089,Individual,VEH-109,Honda CR-V,SUV,Rubavu,2026-05-22,2026-05-25,2026-05-25,56,168,Credit Card,Late Return,
+RNT-10380,CUST-1031,Corporate,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-05-29,2026-06-07,2026-06-07,54,486,Bank Transfer,completed,
+RNT-10381,CUST-1020,Corporate,VEH-108,Mitsubishi Montero,4x4,Musanze,2026-07-13,2026-07-14,2026-07-14,78,78,mobile money,Active,"GPS, Insurance"
+RNT-10382,CUST-1041,VIP,VEH-102,Toyota Corolla,Sedan,Musanze,2026-03-10,2026-03-14,2026-03-16,38,152,mobile money,Completed,GPS
+RNT-10383,CUST-1004,Individual,VEH-101,Toyota RAV4,SUV,Nyarugenge,2026-07-15,2026-07-22,2026-07-22,55,385,Credit Card,Completed,Roof Rack
+RNT-10384,CUST-1168,Corporate,VEH-104,Toyota HiAce,Van,Kicukiro,2026-05-17,2026-05-24,2026-05-26,85,595,Bank Transfer,Late Return,GPS
+RNT-10385,CUST-1147,VIP,VEH-102,Toyota Corolla,Sedan,Musanze,2026-04-11,2026-04-15,2026-04-14,38,152,mobile money,Completed,None
+RNT-10386,CUST-1018,Corporate,VEH-105,Kia Sportage,SUV,Kicukiro,2026-06-26,2026-06-28,2026-06-29,50,100,Cash,Completed,"GPS, Insurance"
+RNT-10387,CUST-1052,VIP,VEH-110,Ford Transit,Van,Kicukiro,2026-05-14,2026-05-22,2026-05-22,90,720,mobile money,Cancelled,Child Seat
+RNT-10388,CUST-1140,Individual,VEH-103,Hyundai Tucson,SUV,Kigali,2026-08-07,2026-08-08,2026-08-08,52,52,mobile money,Late Return,
+RNT-10389,CUST-1178,Corporate,VEH-106,Nissan X-Trail,SUV,Kigali,2026-07-21,2026-08-04,2026-08-06,54,756,Card,Late Return,GPS
+RNT-10390,CUST-1053,Individual,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-09-18,2026-09-19,2026-09-19,85,85,Card,Late Return,GPS
+RNT-10391,CUST-1012,Individual,VEH-109,Honda CR-V,suv,Rubavu,2026-07-19,2026-07-27,2026-07-29,56,$448.00,Mobile Money,completed,GPS
+RNT-10392,CUST-1130,Individual,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-02-17,2026-02-27,2026-02-28,34,340,Mobile Money,Cancelled,
+RNT-10393,CUST-1034,Individual,VEH-105,Kia Sportage,SUV,Kicukiro,2026-06-20,2026-07-03,2026-07-03,50,650,Card,Late Return,"GPS, Insurance"
+RNT-10394,CUST-1116,VIP,VEH-104,Toyota HiAce,Van,Kigali,2026-04-23,2026-04-26,2026-04-25,85,255,mobile money,Completed,Child Seat
+RNT-10395,CUST-1028,Individual,VEH-108,Mitsubishi Montero,4x4,Nyarugenge,2026-06-19,2026-06-26,2026-06-26,78,546,mobile money,Late Return,Child Seat
+RNT-10396,CUST-1116,VIP,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-02-25,2026-02-28,2026-02-27,$78/day,234,Card,Late Return,
+RNT-10397,CUST-1179,Individual,VEH-101,Toyota RAV4,SUV,Gasabo,2026-06-26,2026-06-29,2026-06-29,55,165,Card,Active,"GPS, Insurance"
+RNT-10398,CUST-1102,Individual,VEH-101,Toyota RAV4,SUV,Rubavu,2026-06-12,2026-06-17,2026-06-16,55,275,Credit Card,Completed,None
+RNT-10399,CUST-1116,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Musanze,2026-05-17,2026-05-19,2026-05-19,110,220,Mobile Money,Active,GPS
+RNT-10400,CUST-1004,Corporate,VEH-104,Toyota HiAce,Van,Gasabo,2026-04-21,2026-05-05,2026-05-05,85,1190,Bank Transfer,Completed,Roof Rack
+RNT-10401,CUST-1151,VIP,VEH-102,Toyota Corolla,Sedan,Kigali,2026-02-12,2026-02-16,2026-02-18,38,152,Cash,Active,GPS
+RNT-10402,CUST-1085,Corporate,VEH-101,Toyota RAV4,SUV,Nyarugenge,2026-02-04,2026-02-07,2026-02-08,55,165,Cash,Cancelled,None
+RNT-10403,CUST-1008,Corporate,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-04-08,2026-04-14,2026-04-14,34,204,Credit Card,Late Return,"GPS, Insurance"
+RNT-10404,CUST-1115,Individual,VEH-101,Toyota RAV4,SUV,Musanze,2026-05-15,2026-05-26,2026-05-26,55,605,Cash,Cancelled,Roof Rack
+RNT-10405,CUST-1123,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-07-25,2026-07-28,,38,114,Cash,Active,
+RNT-10406,CUST-1135,Individual,VEH-111,Volkswagen Polo,Compact,Musanze,2026-01-19,2026-01-26,2026-01-25,34 USD,238,Card,Late Return,None
+RNT-10407,CUST-1140,Corporate,VEH-106,Nissan X-Trail,SUV,musanze,2026-07-27,2026-08-01,2026-08-01,54,270,Mobile Money,Late Return,Roof Rack
+RNT-10408,CUST-1057,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,08/10/2026,2026-10-14,2026-10-13,50,300,mobile money,Active,Child Seat
+RNT-10409,CUST-1026,Individual,VEH-111,Volkswagen Polo,Compact,Gasabo,2026-05-26,2026-06-04,2026-06-03,34,306,Card,Completed,Child Seat
+RNT-10410,CUST-1148,Corporate,VEH-106,Nissan X-Trail,SUV,Gasabo,2026-04-10,2026-04-14,2026-04-15,54,216,Bank Transfer,Late Return,Roof Rack
+RNT-10411,CUST-1008,VIP,VEH-110,Ford Transit,Van,Musanze,2026-03-23,2026-04-02,2026-04-02,90,900,Cash,completed,"GPS, Insurance"
+RNT-10412,CUST-1045,Corporate,VEH-101,Toyota RAV4,SUV,Kigali,2026-02-07,2026-02-11,2026-02-12,55,220,Credit Card,Completed,Roof Rack
+RNT-10413,CUST-1123,Corporate,VEH-106,Nissan X-Trail,SUV,Musanze,2026-04-23,2026-05-06,2026-05-06,54,702,Bank Transfer,Active,"GPS, Insurance"
+RNT-10414,CUST-1016,Corporate,VEH-103,Hyundai Tucson,SUV,Musanze,2026-03-23,2026-04-05,2026-04-05,$52/day,$676.00,mobile money,Late Return,GPS
+RNT-10415,CUST-1096,Corporate,VEH-110,Ford Transit,Van,Kigali,2026-07-01,2026-07-06,2026-07-06,90,450,Credit Card,Active,
+RNT-10416,CUST-1112,Corporate,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-04-09,2026-04-21,2026-04-22,34,408,Card,completed,"GPS, Insurance"
+RNT-10417,CUST-1058,Individual,VEH-103,Hyundai Tucson,SUV,Nyarugenge,2026-06-16,2026-06-28,2026-06-30,52,624,Bank Transfer,Active,Child Seat
+RNT-10418,CUST-1001,Individual,VEH-107,Toyota Yaris,Compact,Musanze,2026-04-13,2026-04-23,2026-04-23,32,320,mobile money,Active,
+RNT-10419,CUST-1145,Corporate,VEH-108,Mitsubishi Montero,4x4,Gasabo,2026-06-28,2026-07-10,2026-07-10,78,936,Credit Card,Late Return,"GPS, Insurance"
+RNT-10420,CUST-1043,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Rubavu,2026-06-30,2026-07-08,2026-07-08,110,880,Bank Transfer,Active,Child Seat
+RNT-10421,CUST-1178,Corporate,VEH-106,Nissan X-Trail,SUV,Kicukiro,2026-03-06,2026-03-18,2026-03-18,54,648,Mobile Money,Cancelled,None
+RNT-10422,CUST-1108,Individual,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-07-22,2026-07-28,2026-07-29,32,192,Cash,Completed,None
+RNT-10423,CUST-1148,Individual,VEH-103,Hyundai Tucson,SUV,Nyarugenge,2026-02-16,2026-03-01,2026-02-28,52,676,Mobile Money,Late Return,GPS
+RNT-10424,CUST-1082,VIP,VEH-102,Toyota Corolla,Sedan,Kigali,2026-07-04,2026-07-07,2026-07-07,38,114,Credit Card,Completed,Roof Rack
+RNT-10425,CUST-1024,VIP,VEH-110,Ford Transit,Minivan,Nyarugenge,2026-01-25,2026-02-01,2026-02-03,90,630,Credit Card,completed,None
+RNT-10426,CUST-1041,Corporate,VEH-102,Toyota Corolla,Sedan,Kicukiro,2026-04-25,2026-04-29,2026-04-29,38,152,Card,completed,
+RNT-10427,CUST-1139,VIP,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-06-11,2026-06-15,2026-06-15,34,136,Mobile Money,Cancelled,Roof Rack
+RNT-10428,CUST-1141,Corporate,VEH-103,Hyundai Tucson,SUV,Kigali,2026-07-13,2026-07-14,2026-07-14,52,52,Mobile Money,Late Return,
+RNT-10429,CUST-1161,Individual,VEH-108,Mitsubishi Montero,4x4,Gasabo,2026-01-23,2026-01-27,2026-01-27,78,312,Card,Late Return,GPS
+RNT-10430,CUST-1122,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-09-08,2026-09-16,2026-09-18,50,400,Bank Transfer,Completed,
+RNT-10431,CUST-1140,Corporate,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-07-24,2026-07-30,2026-07-30,52,312,Cash,Completed,"GPS, Insurance"
+RNT-10432,CUST-1113,Corporate,VEH-105,Kia Sportage,SUV,Gasabo,2026-05-27,2026-06-06,,$50/day,500,Mobile Money,Active,
+RNT-10433,CUST-1171,Corporate,VEH-102,Toyota Corolla,Sedan,Rubavu,2026-07-05,2026-07-18,2026-07-19,38,494,Cash,completed,Child Seat
+RNT-10434,CUST-1142,Corporate,VEH-107,Toyota Yaris,Compact,Musanze,2026-08-12,2026-08-21,2026-08-23,32,288,Cash,completed,Child Seat
+RNT-10435,CUST-1122,VIP,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-01-27,2026-02-05,2026-02-06,38 USD,342,mobile money,completed,
+RNT-10436,CUST-1159,Individual,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-04-08,2026-04-11,2026-04-11,38,114,Credit Card,Active,GPS
+RNT-10437,CUST-1109,Corporate,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-04-23,2026-05-07,2026-05-09,34,$476.00,Credit Card,completed,"GPS, Insurance"
+RNT-10438,CUST-1082,Corporate,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-10-21,2026-10-28,2026-10-29,38,266,Bank Transfer,Late Return,Roof Rack
+RNT-10439,CUST-1118,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Musanze,2026-10-04,2026-10-17,2026-10-17,110,1430,Mobile Money,Cancelled,Child Seat
+RNT-10440,CUST-1038,Individual,VEH-110,Ford Transit,Van,Musanze,2026-03-05,2026-03-15,2026-03-14,90,900,Mobile Money,Late Return,Roof Rack
+RNT-10441,CUST-1089,Corporate,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-09-15,2026-09-25,2026-09-26,50,500,Cash,Completed,Child Seat
+RNT-10442,CUST-1071,Corporate,VEH-103,Hyundai Tucson,S.U.V.,Musanze,03/08/2026,2026-08-04,2026-08-04,52,52,Bank Transfer,Active,GPS
+RNT-10443,CUST-1122,VIP,VEH-106,Nissan X-Trail,SUV,Kigali,2026-07-01,2026-07-15,2026-07-14,54,756,Bank Transfer,Late Return,"GPS, Insurance"
+RNT-10444,CUST-1126,Corporate,VEH-104,Toyota HiAce,Van,Gasabo,2026-06-12,2026-06-24,2026-06-24,85,1020,Bank Transfer,Late Return,
+RNT-10445,CUST-1107,Individual,VEH-111,Volkswagen Polo,Compact,Kigali,2026-04-16,2026-04-24,2026-04-24,34,272,Cash,Cancelled,Roof Rack
+RNT-10446,CUST-1096,Corporate,VEH-109,Honda CR-V,SUV,Gasabo,2026-02-12,2026-02-17,2026-02-19,56,280,mobile money,Cancelled,Child Seat
+RNT-10447,CUST-1135,Individual,VEH-101,Toyota RAV4,SUV,Gasabo,2026-04-18,2026-05-02,2026-05-02,55,770,Mobile Money,Active,GPS
+RNT-10448,CUST-1117,Corporate,VEH-106,Nissan X-Trail,SUV,Rubavu,2026-04-21,2026-04-26,2026-04-26,54,270,Cash,completed,None
+RNT-10449,CUST-1163,Corporate,VEH-111,Volkswagen Polo,Compact,Kigali,2026-05-13,2026-05-19,2026-05-19,34,204,mobile money,Cancelled,Child Seat
+RNT-10450,CUST-1122,Individual,VEH-109,Honda CR-V,SUV,Kicukiro,2026-07-05,2026-07-08,2026-07-07,$56/day,168,Bank Transfer,Completed,"GPS, Insurance"
+RNT-10451,CUST-1008,Corporate,VEH-101,Toyota RAV4,SUV,GASABO,2026-04-29,2026-05-13,2026-05-13,55,770,Card,Active,
+RNT-10452,CUST-1053,VIP,VEH-111,Volkswagen Polo,Compact,Nyarugenge,2026-09-29,2026-09-30,2026-09-29,34,34,Card,Completed,None
+RNT-10453,CUST-1034,Individual,VEH-110,Ford Transit,Van,Kigali,2026-05-04,2026-05-09,2026-05-10,90,450,Bank Transfer,Late Return,None
+RNT-10454,CUST-1097,VIP,VEH-108,Mitsubishi Montero,4x4,Kicukiro,2026-05-01,2026-05-09,2026-05-09,78,624,Card,completed,Roof Rack
+RNT-10455,CUST-1102,Individual,VEH-102,Toyota Corolla,Sedan,Kigali,2026-09-28,2026-10-09,2026-10-08,38,418,Bank Transfer,completed,
+RNT-10456,CUST-1153,Individual,VEH-105,Kia Sportage,SUV,Kicukiro,2026-03-06,2026-03-14,2026-03-14,50,400,Bank Transfer,Late Return,
+RNT-10457,CUST-1084,VIP,VEH-105,Kia Sportage,SUV,Rubavu,2026-06-11,2026-06-15,2026-06-15,50,200,mobile money,Active,GPS
+RNT-10458,CUST-1154,Corporate,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-03-22,2026-04-03,2026-04-03,34,408,Card,Cancelled,"GPS, Insurance"
+RNT-10459,CUST-1067,Corporate,VEH-107,Toyota Yaris,compact,Rubavu,2026-01-28,2026-02-07,,32,320,Card,completed,Child Seat
+RNT-10460,CUST-1088,Individual,VEH-111,Volkswagen Polo,Compact,Musanze,2026-09-10,2026-09-21,2026-09-21,34,$374.00,mobile money,Late Return,Child Seat
+RNT-10461,CUST-1169,Individual,VEH-103,Hyundai Tucson,SUV,Kicukiro,2026-02-28,2026-03-08,2026-03-08,52,416,Card,Late Return,
+RNT-10462,CUST-1144,Individual,VEH-111,Volkswagen Polo,Compact,Kicukiro Dist.,2026-02-24,2026-02-28,2026-02-28,34,136,Credit Card,Late Return,None
+RNT-10463,CUST-1085,VIP,VEH-105,Kia Sportage,SUV,Musanze,2026-06-09,2026-06-17,2026-06-16,50,400,Mobile Money,Cancelled,GPS
+RNT-10464,CUST-1163,Individual,VEH-110,Ford Transit,Van,Musanze,2026-02-15,2026-02-23,2026-02-23,90 USD,720,mobile money,Completed,
+RNT-10465,CUST-1098,Individual,VEH-105,Kia Sportage,SUV,Nyarugenge,2026-02-06,2026-02-20,2026-02-19,50,700,Credit Card,Active,Child Seat
+RNT-10466,CUST-1088,Corporate,VEH-110,Ford Transit,Van,Nyarugenge,2026-03-24,2026-03-30,2026-03-29,90,540,Card,Active,GPS
+RNT-10467,CUST-1125,VIP,VEH-111,Volkswagen Polo,Compact,Gasabo,2026-06-19,2026-06-30,2026-06-30,34,374,Mobile Money,Cancelled,"GPS, Insurance"
+RNT-10468,CUST-1054,Individual,VEH-110,Ford Transit,Van,Gasabo,2026-09-17,2026-09-30,2026-09-29,$90/day,1170,Mobile Money,Active,Roof Rack
+RNT-10469,CUST-1112,Corporate,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-09-11,2026-09-18,2026-09-18,32,224,Mobile Money,completed,Child Seat
+RNT-10470,CUST-1096,Corporate,VEH-106,Nissan X-Trail,SUV,Musanze,2026-04-17,2026-04-18,2026-04-20,54,54,Mobile Money,Active,Child Seat
+RNT-10471,CUST-1178,VIP,VEH-105,Kia Sportage,SUV,Gasabo,2026-03-03,2026-03-10,2026-03-11,50,350,mobile money,Late Return,Child Seat
+RNT-10472,CUST-1017,Corporate,VEH-105,Kia Sportage,SUV,Kicukiro,2026-08-31,2026-09-12,2026-09-13,50,600,mobile money,completed,"GPS, Insurance"
+RNT-10473,CUST-1112,Individual,VEH-106,Nissan X-Trail,SUV,nyarugenge,2026-04-16,2026-04-19,2026-04-18,54,162,Cash,Completed,Child Seat
+RNT-10474,CUST-1058,Individual,VEH-104,Toyota HiAce,Van,Rubavu,2026-01-21,2026-01-31,2026-02-01,85,850,Credit Card,Completed,"GPS, Insurance"
+RNT-10475,CUST-1167,Corporate,VEH-107,Toyota Yaris,Compact,Rubavu,2026-05-20,2026-06-02,2026-06-03,32,416,mobile money,Completed,Roof Rack
+RNT-10476,CUST-1013,Corporate,VEH-111,Volkswagen Polo,Compact,Kigali,10/03/2026,2026-03-17,2026-03-17,34,238,Cash,Completed,Roof Rack
+RNT-10477,CUST-1065,Corporate,VEH-112,Toyota Land Cruiser Prado,4x4,Gasabo,2026-04-25,2026-05-07,2026-05-09,110,1320,Card,Completed,"GPS, Insurance"
+RNT-10478,CUST-1108,Corporate,VEH-111,Volkswagen Polo,Compact,Musanze,2026-05-28,2026-06-07,2026-06-08,34,340,Card,Active,None
+RNT-10479,CUST-1027,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Musanze,2026-03-11,2026-03-16,2026-03-16,110,550,Mobile Money,Cancelled,Child Seat
+RNT-10480,CUST-1156,Individual,VEH-105,Kia Sportage,SUV,Musanze,2026-04-23,2026-04-29,2026-05-01,50,300,Cash,Late Return,Child Seat
+RNT-10481,CUST-1011,Individual,VEH-108,Mitsubishi Montero,4x4,Gasabo,2026-09-13,2026-09-19,2026-09-19,78,468,Mobile Money,Completed,
+RNT-10482,CUST-1023,Corporate,VEH-110,Ford Transit,Van,Rubavu,2026-09-19,2026-09-22,2026-09-22,90,270,mobile money,Completed,
+RNT-10483,CUST-1026,VIP,VEH-111,Volkswagen Polo,Compact,Gasabo,2026-08-31,2026-09-05,2026-09-05,34,$170.00,Cash,Completed,GPS
+RNT-10484,CUST-1045,Corporate,VEH-105,Kia Sportage,SUV,Kicukiro Dist.,2026-06-19,2026-06-26,2026-06-28,50,350,Mobile Money,Completed,GPS
+RNT-10485,CUST-1003,Individual,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-04-07,2026-04-13,2026-04-13,34,204,Cash,completed,"GPS, Insurance"
+RNT-10486,CUST-1024,VIP,VEH-106,Nissan X-Trail,SUV,Gasabo,2026-03-09,2026-03-16,,$54/day,378,Cash,Cancelled,"GPS, Insurance"
+RNT-10487,CUST-1099,Corporate,VEH-107,Toyota Yaris,Compact,Rubavu,2026-04-05,2026-04-07,2026-04-07,32,64,Card,Completed,Child Seat
+RNT-10488,CUST-1027,Corporate,VEH-110,Ford Transit,Van,Nyarugenge,2026-08-22,2026-08-25,2026-08-26,90,270,Cash,Late Return,Roof Rack
+RNT-10489,CUST-1008,Individual,VEH-108,Mitsubishi Montero,4x4,Nyarugenge,2026-03-08,2026-03-15,2026-03-15,78,546,Mobile Money,Completed,"GPS, Insurance"
+RNT-10490,CUST-1168,VIP,VEH-101,Toyota RAV4,SUV,Rubavu,2026-10-05,2026-10-18,2026-10-20,55,715,mobile money,completed,Child Seat
+RNT-10491,CUST-1172,VIP,VEH-109,Honda CR-V,SUV,Musanze,2026-02-27,2026-03-06,2026-03-08,56,392,Card,Active,None
+RNT-10492,CUST-1089,Corporate,VEH-103,Hyundai Tucson,SUV,Musanze,2026-02-06,2026-02-07,2026-02-09,52,52,Credit Card,completed,None
+RNT-10493,CUST-1127,Individual,VEH-102,Toyota Corolla,sedan,Kicukiro,2026-05-13,2026-05-19,2026-05-19,38 USD,228,Mobile Money,completed,Child Seat
+RNT-10494,CUST-1141,Corporate,VEH-107,Toyota Yaris,Compact,Gasabo,2026-02-19,2026-02-27,2026-02-27,32,256,mobile money,Cancelled,GPS
+RNT-10495,CUST-1128,Corporate,VEH-106,Nissan X-Trail,SUV,Kigali City,2026-01-19,2026-01-21,2026-01-21,54,108,Cash,Completed,Roof Rack
+RNT-10496,CUST-1141,Corporate,VEH-102,Toyota Corolla,Sedan,Musanze,2026-06-14,2026-06-23,2026-06-24,38,342,Credit Card,Cancelled,"GPS, Insurance"
+RNT-10497,CUST-1094,Corporate,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-06-28,2026-07-07,2026-07-06,85,765,mobile money,completed,None
+RNT-10498,CUST-1169,VIP,VEH-112,Toyota Land Cruiser Prado,4x4,Nyarugenge,2026-03-09,2026-03-11,2026-03-10,110,220,Card,Active,GPS
+RNT-10499,CUST-1088,VIP,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-10-17,2026-10-26,2026-10-26,34,306,Card,Completed,GPS
+RNT-10500,CUST-1043,Corporate,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-08-07,2026-08-09,2026-08-09,52,104,mobile money,Active,Child Seat
+RNT-10501,CUST-1031,Corporate,VEH-104,Toyota HiAce,Van,Nyarugenge,2026-04-17,2026-04-29,2026-04-29,85,1020,Mobile Money,Cancelled,GPS
+RNT-10502,CUST-1163,Individual,VEH-102,Toyota Corolla,Sedan,Nyarugenge,2026-09-01,2026-09-12,2026-09-13,38,418,mobile money,Active,None
+RNT-10503,CUST-1002,Individual,VEH-112,Toyota Land Cruiser Prado,4x4,Kigali,2026-10-20,2026-10-27,2026-10-26,110,770,mobile money,Cancelled,Roof Rack
+RNT-10504,CUST-1046,Individual,VEH-103,Hyundai Tucson,SUV,Rubavu,2026-03-16,2026-03-18,2026-03-18,$52/day,104,Card,completed,Roof Rack
+RNT-10505,CUST-1083,Individual,VEH-107,Toyota Yaris,Compact,Nyarugenge,2026-05-17,2026-05-22,2026-05-22,32,160,Bank Transfer,Late Return,None
+RNT-10506,CUST-1035,Individual,VEH-107,Toyota Yaris,Compact,musanze,2026-10-17,2026-10-31,2026-10-31,32,$448.00,Card,completed,
+RNT-10507,CUST-1056,Individual,VEH-104,Toyota HiAce,Van,Musanze,2026-06-07,2026-06-18,2026-06-18,85,935,Card,Active,
+RNT-10508,CUST-1167,Individual,VEH-109,Honda CR-V,SUV,Musanze,2026-06-24,2026-07-06,2026-07-06,56,672,Bank Transfer,completed,None
+RNT-10509,CUST-1150,Individual,VEH-111,Volkswagen Polo,Compact,Rubavu,2026-08-11,2026-08-22,2026-08-24,34,374,mobile money,Late Return,None
+RNT-10510,CUST-1004,Individual,VEH-102,Toyota Corolla,Sedan,Nyarugenge,25/03/2026,2026-03-26,2026-03-28,38,38,Mobile Money,Active,"GPS, Insurance"
+RNT-10511,CUST-1042,VIP,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-03-25,2026-04-08,2026-04-08,34,476,Card,Late Return,Child Seat
+RNT-10512,CUST-1139,Corporate,VEH-106,Nissan X-Trail,SUV,Nyarugenge,2026-03-03,2026-03-13,2026-03-12,54,540,Card,completed,Child Seat
+RNT-10006,CUST-1032,Corporate,VEH-102,Toyota Corolla,Sedan,Musanze,2026-06-09,2026-06-23,2026-06-25,38,532,mobile money,Late Return,Roof Rack
+RNT-10020,CUST-1125,Corporate,VEH-109,Honda CR-V,SUV,Gasabo,2026-03-16,2026-03-27,2026-03-27,56,616,mobile money,Active,"GPS, Insurance"
+RNT-10045,CUST-1111,Individual,VEH-101,Toyota RAV4,SUV,Kicukiro,2026-07-15,2026-07-28,2026-07-27,55,715,Mobile Money,Late Return,Child Seat
+RNT-10089,CUST-1056,Corporate,VEH-105,Kia Sportage,SUV,Rubavu,2026-10-05,2026-10-15,2026-10-15,50,500,Mobile Money,Active,"GPS, Insurance"
+RNT-10133,CUST-1136,Individual,VEH-105,Kia Sportage,SUV,Gasabo,2026-05-21,2026-06-04,2026-06-04,50,700,Bank Transfer,Late Return,GPS
+RNT-10206,CUST-1011,VIP,VEH-105,Kia Sportage,SUV,Musanze,2026-08-01,2026-08-15,2026-08-16,50,700,Cash,Late Return,GPS
+RNT-10311,CUST-1142,Corporate,VEH-107,Toyota Yaris,Compact,Gasabo,2026-07-23,2026-07-25,2026-07-24,32,64,mobile money,Late Return,Child Seat
+RNT-10416,CUST-1112,Corporate,VEH-111,Volkswagen Polo,Compact,Kicukiro,2026-04-09,2026-04-21,2026-04-22,34,408,Card,completed,"GPS, Insurance"
