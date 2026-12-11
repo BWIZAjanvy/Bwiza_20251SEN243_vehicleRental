@@ -1,0 +1,109 @@
+
+TKPROF: Release 21.0.0.0.0 - Development on Fri Dec 11 02:28:00 2026
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Trace file: C:\APP\diag\rdbms\orcl\orcl\trace\orcl_ora_24448_tx2_rental_summary.trc
+Sort options: default
+
+********************************************************************************
+count    = number of times OCI procedure was executed
+cpu      = cpu time in seconds executing 
+elapsed  = elapsed time in seconds executing
+disk     = number of physical reads of buffers from disk
+query    = number of buffers gotten for consistent read
+current  = number of buffers gotten in current mode (usually for update)
+rows     = number of rows processed by the fetch or execute call
+********************************************************************************
+
+SELECT vc.category_id,
+       COUNT(r.rental_id) AS rental_count,
+       COUNT(p.payment_id) AS payment_count
+  FROM janviere_admin.vehicle_categories vc
+  LEFT JOIN janviere_admin.vehicles v
+    ON v.category_id = vc.category_id
+  LEFT JOIN janviere_admin.rentals r
+    ON r.vehicle_id = v.vehicle_id
+  LEFT JOIN janviere_admin.payments p
+    ON p.rental_id = r.rental_id
+ GROUP BY vc.category_id
+ ORDER BY vc.category_id
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.04       0.09          0          0          1           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.02       0.02          4         23          0          10
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.07       0.12          4         23          1          10
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 108  
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+        10         10         10  SORT GROUP BY (cr=23 pr=4 pw=0 time=27976 us starts=1 cost=9 size=240 card=10)
+       523        523        523   HASH JOIN RIGHT OUTER (cr=23 pr=4 pw=0 time=28859 us starts=1 cost=8 size=15432 card=643)
+       516        516        516    VIEW  index$_join$_006 (cr=8 pr=2 pw=0 time=12907 us starts=1 cost=2 size=4096 card=512)
+       516        516        516     HASH JOIN  (cr=8 pr=2 pw=0 time=12803 us starts=1)
+       516        516        516      INDEX FAST FULL SCAN IDX_PAYMENTS_RENTAL_ID (cr=4 pr=1 pw=0 time=4501 us starts=1 cost=1 size=4096 card=512)(object id 75832)
+       516        516        516      INDEX FAST FULL SCAN PK_PAYMENTS (cr=4 pr=1 pw=0 time=1639 us starts=1 cost=1 size=4096 card=512)(object id 75815)
+       523        523        523    HASH JOIN OUTER (cr=15 pr=2 pw=0 time=13269 us starts=1 cost=6 size=10288 card=643)
+        15         15         15     HASH JOIN OUTER (cr=7 pr=0 pw=0 time=3622 us starts=1 cost=4 size=135 card=15)
+        10         10         10      INDEX FULL SCAN PK_VEHICLE_CATEGORIES (cr=1 pr=0 pw=0 time=787 us starts=1 cost=1 size=30 card=10)(object id 75811)
+        12         12         12      TABLE ACCESS FULL VEHICLES (cr=6 pr=0 pw=0 time=765 us starts=1 cost=3 size=72 card=12)
+       520        520        520     VIEW  index$_join$_004 (cr=8 pr=2 pw=0 time=6021 us starts=1 cost=2 size=3598 card=514)
+       520        520        520      HASH JOIN  (cr=8 pr=2 pw=0 time=6018 us starts=1)
+       520        520        520       INDEX FAST FULL SCAN IDX_RENTALS_VEHICLE_ID (cr=4 pr=1 pw=0 time=3118 us starts=1 cost=1 size=3598 card=514)(object id 75831)
+       520        520        520       INDEX FAST FULL SCAN PK_RENTALS (cr=4 pr=1 pw=0 time=1883 us starts=1 cost=1 size=3598 card=514)(object id 75814)
+
+
+
+
+********************************************************************************
+
+OVERALL TOTALS FOR ALL NON-RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.04       0.09          0          0          1           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.02       0.02          4         23          0          10
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.07       0.12          4         23          1          10
+
+Misses in library cache during parse: 1
+
+
+OVERALL TOTALS FOR ALL RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse       10      0.04       0.05          0          0          0           0
+Execute     71      0.03       0.07          0          0          5           1
+Fetch      150      0.01       0.01          0        285          0         118
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total      231      0.08       0.14          0        285          5         119
+
+Misses in library cache during parse: 10
+Misses in library cache during execute: 10
+
+    1  user  SQL statements in session.
+   13  internal SQL statements in session.
+   14  SQL statements in session.
+********************************************************************************
+Trace file: C:\APP\diag\rdbms\orcl\orcl\trace\orcl_ora_24448_tx2_rental_summary.trc
+Trace file compatibility: 12.2.0.0
+Sort options: default
+
+       1  session in tracefile.
+       1  user  SQL statements in trace file.
+      13  internal SQL statements in trace file.
+      14  SQL statements in trace file.
+      14  unique SQL statements in trace file.
+     546  lines in trace file.
+      52  elapsed seconds in trace file.
+
+
