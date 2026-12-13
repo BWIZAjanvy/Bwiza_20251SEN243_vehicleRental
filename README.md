@@ -1,7 +1,7 @@
 # Enterprise Vehicle Rental and Fleet Management System
 
 - **Student Name:** Bwiza Janviere
-- **Student ID:** 20251SEN243
+- **Student ID:** 20251SEN243 [group:D]
 - **Course:** INSY 8311 & Database Development with PL/SQL (Semester I, 2026-2027)
 - **Instructor:** Eric Maniraguha
 
@@ -57,7 +57,7 @@ Supporting Documentation
 ---
 
 ## Phase II – Logical & Relational Data Modeling
-- Translated the vehicle rental and fleet lifecycle into normalized entities (`CUSTOMERS`, `VEHICLES`, `RENTALS`, `PAYMENTS`, reference/lookup tables, and `RENTAL_AUDIT_LOG`) with primary/foreign keys, `NOT NULL` rules, and domain constraints.
+- Created the initial Entity-Relationship Diagram (ERD) and translated the vehicle rental and fleet lifecycle into normalized entities (`CUSTOMERS`, `VEHICLES`, `RENTALS`, `PAYMENTS`, reference/lookup tables, and `RENTAL_AUDIT_LOG`) with primary/foreign keys, `NOT NULL` rules, and domain constraints.
 - Structured schemas and views to support operational transactions, fleet tracking, and reporting without redundant data duplication.
 
 ## Phase III – Oracle 21c Pluggable Database Setup
@@ -65,6 +65,7 @@ Supporting Documentation
 - Organized SQL scripts, verification queries, and repository documentation cleanly for reproducible setup and inspection.
 
 ## Phase IV – PL/SQL Business Logic, Procedures & Functions
+- Reviewed and improved the ERD and relational structure alongside business logic implementation to better support operational rules, relationships, and reporting needs.
 - Implemented modular PL/SQL logic inside `JANVIERE_ADMIN`, including `fn_is_restricted_day` to evaluate schedule and upcoming-month public holiday rules (`'Y'` / `'N'`).
 - Built stored routines, functions, and analytical SQL/views to handle operational workflows, status checks, and fleet/revenue aggregations.
 
@@ -80,3 +81,29 @@ Supporting Documentation
 - **Power BI Dashboard:** Connected `vehicle_rental_dashboard.pbix` to `D_20251SEN243_JANVIERE_RENT_DB` and verified live refresh of `RENTAL_AUDIT_LOG` and fleet/revenue visuals.
 - **Python Verification Script:** Added `check_db_status.py` using `oracledb` to confirm PDB connection, `[ENABLED]` guard triggers, and recent `RENTAL_AUDIT_LOG` entries from the terminal.
 - **Presentation & Pipeline:** Prepared the final presentation (`docs/presentation/`) featuring the live demo on Slide 8 and the pipeline diagram (`data_pipeline.png`) on Slide 9.
+
+---
+
+## Data Pipeline, Challenges & Future Work
+
+### 8-Stage Data Pipeline
+![8-Stage Data Pipeline](docs/pipeline/data_pipeline.png)
+
+1. **Raw Sources:** Fleet inventory, rental bookings, payment records, customer records, and weekday/holiday calendar rules.
+2. **Data Model:** Normalized relational schema (`VEHICLES`, `VEHICLE_CATEGORIES`, `RENTALS`, `PAYMENTS`, `CUSTOMERS`) and reporting views (`VW_DISTRICT_REVENUE_SUMMARY`, `VW_FLEET_AVAILABILITY`).
+3. **Oracle PDB Setup:** Configured pluggable database `D_20251SEN243_JANVIERE_RENT_DB` under schema `JANVIERE_ADMIN` with appropriate roles and privileges.
+4. **Cleaning & Loading:** Validated referential integrity, dates, amounts, and operational statuses before and during data loading.
+5. **PL/SQL Business Logic:** Implemented stored procedures, functions, and views supporting rental operations and analytics.
+6. **Security & Auditing:** Enforced weekday/holiday rules and role access via PL/SQL triggers with autonomous logging to `RENTAL_AUDIT_LOG` (`DENIED` vs. `ALLOWED`).
+7. **Innovation (Power BI):** Connected Power BI Desktop (`vehicle_rental_dashboard.pbix`) to `D_20251SEN243_JANVIERE_RENT_DB` to visualize KPI cards, district revenue, fleet status, and audit logs.
+8. **Decisions & Impact:** Enabled data-driven fleet and revenue monitoring alongside auditable security enforcement.
+
+### Challenges Encountered
+- **Database Connectivity & Power BI Integration:** Connecting Power BI Desktop smoothly to the Oracle PDB (`D_20251SEN243_JANVIERE_RENT_DB`) and ensuring connection examples use `<your_password>` placeholders rather than hardcoded credentials.
+- **Trigger Rule & Audit Verification:** Testing weekday, holiday, and role-based restrictions so `DENIED` and `ALLOWED` actions record accurate `DETAILS`, `OPERATION`, `STATUS`, and `TABLE_NAME` entries in `RENTAL_AUDIT_LOG`.
+- **Visual Aggregation & Formatting:** Preventing unintended summing on identifier fields (`AUDIT_ID` set to *Don't summarize*) and filtering visuals cleanly (such as isolating `DENIED` status rows).
+
+### Future Work
+- **Automated Verification & Refresh:** Add a lightweight Python `oracledb` check script and configure scheduled/on-demand refresh workflows to keep reporting up to date.
+- **Deeper Security & Alerting:** Expand role-based access testing and monitor repeated `DENIED` attempts for proactive compliance reviews.
+- **Expanded Analytics:** Add time-series trend analysis, district drill-downs, and automated pre-load data quality checks.
